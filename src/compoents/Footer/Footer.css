@@ -1,0 +1,24 @@
+
+  .social-media a {
+    margin-left: 5px;
+  }
+  .social-media a img {
+    height: 40px;
+  margin-left: 20px;
+    cursor: pointer;
+  }
+  @media screen and (max-width:1096px) {
+    .social-media {
+      margin-top: 39px;
+      display: grid;
+    }
+    .social-media a {
+      display: flex;
+      justify-content: center;
+    }
+    .social-media a img {
+      height: 40px;
+margin-top: 20px; 
+   }
+  }
+  

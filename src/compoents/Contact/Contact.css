@@ -1,0 +1,71 @@
+/*:root {
+    /* Dark Mode */
+    /*--black-color-bg: #0d1117;
+    --gray-color: #161b22;
+    --purple-color: #acb4fe;
+    --purple-smoke-color: #cbbee7;
+    --white-smoke-color: #8b949e;
+    --white-color: #e5e5e5;
+    --gradient-color: linear-gradient(99.51deg, #cbbee7 9.03%, #ffffff 89.53%);*/
+  
+    /* Light Mode */
+    /*--white-color-bg: #dfe0ec;
+    --white-color-smoke-bg: #dfe0eb;
+    --purple-dark-color: #ae88fe;
+    --black-color: #212121;
+    --white-gradient-color: linear-gradient(
+      99.51deg,
+      #acb4fe 9.03%,
+      #ae88fe 89.53%
+    );
+  }*/
+
+.container{
+    background-color:white;
+
+}
+.moha_img{
+    background-image: url(./moha.awad.jpg);
+    background-position: center;
+ background-size: 15rem;
+background-repeat: no-repeat;
+}
+body{
+    margin: 0px 0px 50px 0px;
+    background-color:  #0d1117;
+}
+#contact{
+    margin: 0px 0px 20px 0px;
+}
+.form-control{
+background-color: rgb(238, 238, 225);
+}
+.contact_me{
+    margin-top: 10px;
+}
+.img_contact{
+color: white;
+position: absolute;
+margin: 3rem 0rem;
+}
+
+.hr_contact{
+    margin-left: 20px;
+    border-top: 1px solid  white;
+    width: 90px;
+    color: var(--white-smoke-color);
+}
+@media screen and (max-width: 1096px) {
+    .img_contact{
+        color: white;
+        position: relative;
+        display: flex;
+        text-align: center;
+        justify-content: center;
+        justify-items: center;
+        justify-self: center;
+        }
+    
+        
+  }
+  

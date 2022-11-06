@@ -1,0 +1,96 @@
+
+.project_button {
+  display: flex;
+}
+.project_button h4 {
+  margin-left: 50px;
+  font-size: 15px;
+  cursor: pointer;
+  padding: 10px 15px;
+  transition: 1s;
+}
+h1{
+  color:white;
+ 
+}
+
+.projectContainer__title--active {
+  text-align: center;
+  border-bottom:2px solid hsl(243, 80%, 62%);
+  padding: 12px 24px;
+  color: white;
+}
+.projects_container {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: center;
+  margin: 0 auto;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.5s;
+}
+.project_title {
+  color: white;
+}
+.project_width {
+  width: 28%;
+  margin: 93px;
+  transition: transform 0.5s;
+  cursor: pointer;
+  transition: 0.5s;
+}
+.project_box {
+  width: 60%;
+  height: 130px;
+  position: relative;
+  border-radius: 10px;
+  box-shadow: rgba(136, 50, 50, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+  transition: 0.5s;
+}
+.project_img {
+  height: 140%;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  border-radius: 0px;
+  transition: 0.5s;
+}
+.project_img img {
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+}
+.blackdrop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: rgba(205, 198, 198, 0.3);
+}
+.project_width:hover {
+  transform: scale(1.05);
+}
+.project_box h6 {
+  text-align: center;
+  margin-top: 10px;
+}
+@media screen and (max-width: 768px) {
+  .projects_container {
+    width: 100%;
+  }
+  .project-width {
+    width: 50%;
+  }
+  .project_box {
+    width: 100%;
+  }
+  .project_box h6 {
+    font-size: 15px;
+  }
+  .project_button h4 {
+    padding: 10px 20px;
+    font-size: 15px;
+  }
+}
