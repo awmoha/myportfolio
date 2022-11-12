@@ -46,7 +46,8 @@
   margin-top: 70px;
 }
 
-@media (max-width: 425px) {
+@media (max-width: 768px) {
+
   .about-left {
     padding: 20px;
     text-align: left;
@@ -54,10 +55,12 @@
   }
 
   .container-about {
-    display: block;
-  }
+    display: flex;
+    justify-content: center; 
+   }
 
   .about-right img {
     margin: 0 1rem;
   }
 }
+

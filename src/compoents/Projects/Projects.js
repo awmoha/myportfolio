@@ -20,11 +20,12 @@ const Projects = () => {
         </h1>
     <small>Collection of selected work from my studies</small>
     </div>
-        <div className="project_button col-10 col-sm-5 col-md-4 col-xl-3">
+        <div className="project_button">
           <Link to="project_scroll" smooth={true} duration={500}>
             <h4
               className={
                 choosen ? "projectContainer__title--active" : undefined
+                
               }
               onClick={() => setChoosen(true)}
               data-aos="fade-up"

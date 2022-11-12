@@ -1,6 +1,6 @@
-:root {
+/*:root {
   /* Dark Mode */
-  /* --black-color-bg: #0d1117;
+/* --black-color-bg: #0d1117;
   --gray-color: #161b22;
   --purple-color: #acb4fe;
   --purple-smoke-color: #cbbee7;
@@ -8,8 +8,8 @@
   --white-color: #e5e5e5;
   --gradient-color: linear-gradient(99.51deg, #cbbee7 9.03%, #ffffff 89.53%); */
 
-  /* Light Mode */
-  --white-color-bg: #dfe0ec;
+/* Light Mode */
+/*--white-color-bg: #dfe0ec;
   --white-color-smoke-bg: #dfe0eb;
   --purple-dark-color: #ae88fe;
   --black-color: #212121;
@@ -19,7 +19,7 @@
     #acb4fe 9.03%,
     #ae88fe 89.53%
   );
-}
+}*/
 
 .container {
   background-color: whitesmoke;
@@ -64,5 +64,11 @@ body {
     justify-content: center;
     justify-items: center;
     justify-self: center;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  #contact  {
+    padding: 0px 10px;
   }
 }

@@ -42,7 +42,7 @@ const getElementVal = (id) => {
 }
   return (
     <Element id="contact">
-      <section className="row img_contact col-12" data-aos="fade-up">
+      <section className="row img_contact col-12 col-sm-7 col-md-6 col-lg-6 " data-aos="fade-up">
         <h3 className="col-12">Contact</h3>
         <strong className="col-12">Mohammad Awad</strong>
         <img
@@ -63,13 +63,13 @@ const getElementVal = (id) => {
       </section>
 
       <div
-        class="container mt-5 col-7 col-sm-7 col-md-6 col-lg-5 col-xl-6"
+        class="container mt-5 col-10 col-sm-7 col-md-6 col-lg-5 col-xl-6"
         data-aos="fade-up"
       >
         <h3 class="text-center pt-4">Contact me</h3>
         <br />
         <div class="row">
-          <div class=" col-sm-8 col-md-10 m-5 ">
+          <div class="col-sm-8 col-md-10 m-5 ">
             <form id="contact_form" className="contact_form" onSubmit={(e) => e.preventDefault()}>
               <label>Your name</label>
               <input class="form-control" required name="name" id="nameField" />

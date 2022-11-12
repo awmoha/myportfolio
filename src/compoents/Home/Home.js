@@ -43,7 +43,7 @@ export const Home = () => {
             <Lottie options={defaultOptions} />
           </div>
         </div>
-        <article className="skills">
+        <article className="skills col-12 col-sm-10 col-md-5 col-lg-4 col-xl-3">
           <div className="hr">
             <hr></hr>
           </div>
