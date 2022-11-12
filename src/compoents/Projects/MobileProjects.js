@@ -15,7 +15,7 @@ import ba5 from "../../assets/Projects/mobil/Bank_atm/5.png"
 const MobileProjects = [
   {
     title: "Todo List",
-    img: todoLi,
+    img: todoLi3,
     desc:
       "Todo List",
     lang: "HTML, CSS, Javascript",

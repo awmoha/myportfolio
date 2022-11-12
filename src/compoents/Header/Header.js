@@ -1,13 +1,11 @@
 import "./Header.css";
 import { useState, useEffect } from "react";
 import { Link } from "react-scroll";
-
-import { RiSunFill } from "react-icons/ri";
-import { AiFillGithub } from "react-icons/ai";
+import "@theme-toggles/react/css/Classic.css";
+import { Classic } from "@theme-toggles/react";
 export default function Header({ handleModeChange }) {
   const [show, setShow] = useState(false);
   const [home, setHome] = useState(true);
-  const [skills, setSkills] = useState(false);
   const [proj, setProj] = useState(false);
   const [contacts, setContact] = useState(false);
   const q = window.matchMedia("(max-width: 768px)").matches;
@@ -18,8 +16,6 @@ export default function Header({ handleModeChange }) {
       if (q) {
         if (scrolls > 0 && scrolls < 360) {
           navhome();
-        } else if (scrolls > 361 && scrolls < 1330) {
-          navskills();
         } else if (scrolls > 1331 && scrolls < 1954) {
           navproj();
         } else {
@@ -47,28 +43,18 @@ export default function Header({ handleModeChange }) {
   }
   function navhome() {
     setHome(true);
-    setSkills(false);
-    setProj(false);
-    setContact(false);
-    setShow(false);
-  }
-  function navskills() {
-    setHome(false);
-    setSkills(true);
     setProj(false);
     setContact(false);
     setShow(false);
   }
   function navproj() {
     setHome(false);
-    setSkills(false);
     setProj(true);
     setContact(false);
     setShow(false);
   }
   function navcontact() {
     setHome(false);
-    setSkills(false);
     setProj(false);
     setContact(true);
     setShow(false);
@@ -82,7 +68,9 @@ export default function Header({ handleModeChange }) {
           <p className="fullstack">Full-stack developer student</p>
         </h3>
       </div>
-
+      <div onClick={handleModeChange}>
+        <Classic onToggle={() => document.body.classList.toggle("dark")} />
+      </div>
       <div className="header_right">
         <Link to="home" smooth={true} duration={900}>
           <h5 className={home ? "nav-active" : ""} onClick={() => navhome()}>
@@ -143,11 +131,7 @@ export default function Header({ handleModeChange }) {
             Contact
           </h5>
         </Link>
-        
       </div>
-      <button onClick={handleModeChange} className="container-icon">
-        <RiSunFill className="mode-icon" />
-      </button>
     </div>
   );
 }

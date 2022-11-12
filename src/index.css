@@ -9,9 +9,9 @@
   --gradient-color: linear-gradient(99.51deg, #cbbee7 9.03%, #ffffff 89.53%);
 
   /* Light Mode */
-  --white-color-bg: #e1e3f9;
+  --white-color-bg: white;
   --white-color-smoke-bg: #cdd0f3;
-  --purple-dark-color: #ae88fe;
+  --purple-dark-color: #1c1b20;
   --black-color: #212121;
   --white-gradient-color: linear-gradient(
     99.51deg,
@@ -37,19 +37,70 @@ body {
 
 .white-mode {
   transition: 150ms;
-  background-color: var(--white-color-bg);
+  background-color: var(--white-color-smoke-bg);
 }
 
-.white-mode .header-title {
-  background: var(--white-gradient-color);
-  background-size: 100%;
-  background-repeat: repeat;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  -moz-background-clip: text;
-  -moz-text-fill-color: transparent;
+.dark-mode .hello,
+.myText,
+.skills,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.h1_Project,
+small {
+  color: var(--white-color-bg);
+}
+.dark-mode h3 {
+  color: var(--black-color-bg);
+}
+.dark-mode .show {
+  background-color: var(--black-color-bg);
+  color: var(--white-color-bg);
 }
 
+.white-mode .hello {
+  color: var(--black-color-bg);
+}
+.white-mode .myText {
+  color: var(--black-color-bg);
+}
+.white-mode .h1_Project {
+  color: var(--black-color-bg);
+}
+.white-mode h1 {
+  color: var(--black-color-bg);
+}
+.white-mode h2 {
+  color: var(--black-color-bg);
+}
+.white-mode h3 {
+  color: var(--black-color-bg);
+}
+.white-mode h4 {
+  color: var(--black-color-bg);
+}
+.white-mode h5 {
+  color: var(--black-color-bg);
+}
+.white-mode h6 {
+  color: var(--black-color-bg);
+}
+.white-mode strong {
+  color: var(--black-color-bg);
+}
+.white-mode p {
+  color: var(--black-color-bg);
+}
+.white-mode small {
+  color: var(--black-color-bg);
+}
+
+.white-mode .fullstack {
+  color: var(--white-color-bg);
+}
 .white-mode a {
   color: var(--purple-dark-color);
 }
@@ -69,7 +120,6 @@ body {
 
 .purple-text {
   font-weight: 600;
-  color: var(--purple-color);
 }
 
 .white-text {
@@ -100,9 +150,6 @@ body {
     var(--purple-dark-color) 100%
   );
 }
-
-
-
 
 .loader-wrapper {
   width: 100%;
@@ -284,5 +331,3 @@ body {
     border-radius: 50%;
   }
 }
-
-

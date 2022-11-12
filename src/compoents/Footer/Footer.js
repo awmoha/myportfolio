@@ -1,8 +1,6 @@
 import React from "react";
 import "./Footer.css";
-import { Link } from "react-scroll";
 import gmail from "../../assets/social/gmail.svg";
-import facebook from "../../assets/social/facebook.svg";
 import instagram from "../../assets/social/instagram.svg";
 import github from "../../assets/social/github.svg";
 import linkedin from "../../assets/social/linkedin.svg";

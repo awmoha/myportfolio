@@ -11,10 +11,10 @@ import "aos/dist/aos.css";
 
 
 function App() {
-  const [whiteMode, setQuietMode] = useState(false);
+  const [whiteMode, setWhitetMode] = useState(false);
 
   const handleModeChange = () => {
-    setQuietMode(!whiteMode);
+    setWhitetMode(!whiteMode);
   };
   
   const [loading, isLoading] = useState(true);

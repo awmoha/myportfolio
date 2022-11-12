@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import React, { useState } from "react";
 import { SRLWrapper } from "simple-react-lightbox";
 import "./ProjectView.css";
 
@@ -7,7 +7,7 @@ function ProjectView(props) {
 
   window.onclick = function (event) {
     const modal = document.getElementById("select");
-    if (event.target == modal) {
+    if (event.target === modal) {
       props.handleChange();
     }
   };

@@ -50,7 +50,6 @@ const getElementVal = (id) => {
           width="300"
           height="400"
           className="moha_img"
-        
           mt-4
         />
 
