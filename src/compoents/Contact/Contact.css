@@ -24,8 +24,9 @@
 .container {
   background-color: whitesmoke;
 }
+
 .moha_img {
-  background-image: url(./moha.awad.jpg);
+  margin-top: 10px;
   background-position: center;
   background-size: 15rem;
   background-repeat: no-repeat;
@@ -48,7 +49,9 @@ body {
   position: absolute;
   margin: 3rem 0rem;
 }
-
+.lookingStrong {
+  font-weight: 900;
+}
 .hr_contact {
   margin-left: 20px;
   border-top: 1px solid white;
@@ -68,7 +71,7 @@ body {
 }
 
 @media screen and (max-width: 768px) {
-  #contact  {
-    padding: 0px 10px;
+  #contact {
+    padding: 20px 20px;
   }
 }

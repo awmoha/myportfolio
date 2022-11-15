@@ -41,12 +41,10 @@ h1 {
   transition: 0.5s;
 }
 .project_box {
-  width: 60%;
+  width: 40%;
   height: 130px;
   position: relative;
   border-radius: 10px;
-  box-shadow: rgba(136, 50, 50, 0.16) 0px 3px 6px,
-    rgba(0, 0, 0, 0.23) 0px 3px 6px;
   transition: 0.5s;
 }
 .project_img {
@@ -75,6 +73,7 @@ h1 {
   text-align: center;
   margin-top: 10px;
 }
+
 @media screen and (max-width: 768px) {
   .projects_container {
     width: 100%;
@@ -85,9 +84,10 @@ h1 {
   .project_box {
     width: 100%;
     margin: -40px 0px;
+    box-shadow: none;
   }
   .project_box h6 {
-    margin: -15px 0px;
+    margin: 0px 0px;
     font-size: 15px;
   }
   .project_button h4 {

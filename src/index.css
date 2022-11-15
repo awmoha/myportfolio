@@ -45,7 +45,6 @@ body {
 .skills,
 h1,
 h2,
-h3,
 h4,
 h5,
 h6,
@@ -54,13 +53,34 @@ small {
   color: var(--white-color-bg);
 }
 .dark-mode h3 {
+  color: var(--white-color-bg);
+}
+.dark-mode .text-center {
   color: var(--black-color-bg);
 }
 .dark-mode .show {
   background-color: var(--black-color-bg);
   color: var(--white-color-bg);
 }
+.dark-mode .project_view_container {
+  background: var(--white-color-bg);
+}
+.dark-mode label {
+  color: var(--black-color-bg);
+}
 
+.dark-mode .project_view_container div {
+  color: var(--black-color-bg);
+}
+.dark-mode .project_view_body div {
+  color: var(--black-color-bg);
+}
+.dark-mode .p_Lang {
+  color: var(--black-color-bg);
+}
+.white-mode label {
+  color: var(--black-color-bg);
+}
 .white-mode .hello {
   color: var(--black-color-bg);
 }
@@ -82,14 +102,14 @@ small {
 .white-mode h4 {
   color: var(--black-color-bg);
 }
-.white-mode h5 {
-  color: var(--black-color-bg);
-}
 .white-mode h6 {
   color: var(--black-color-bg);
 }
 .white-mode strong {
   color: var(--black-color-bg);
+}
+.white-mode .lookingStrong {
+  color: var(--white-color-bg);
 }
 .white-mode p {
   color: var(--black-color-bg);
@@ -143,6 +163,13 @@ small {
   color: var(--black-color);
 }
 
+.white-mode .project_view_body,
+div {
+  color: var(--white-color-bg);
+}
+.white-mode .p_Lang {
+  color: var(--white-color-bg);
+}
 .white-mode .line {
   background: linear-gradient(
     180deg,

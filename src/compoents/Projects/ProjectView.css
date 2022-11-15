@@ -1,22 +1,20 @@
 .project_view {
   top: 0;
   left: 0;
-  background: rgba(0, 0, 0, 0.3);
-  height: 100vh;
+  height: 70vh;
   width: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
   z-index: 999;
   transition: 0.5s;
-  overflow: hidden;
 }
 .project_views_close {
   transition: display 0.4s;
   display: none;
 }
 .project_view_container {
-  background: rgb(212, 205, 205);
+  background: #0d1117;
   height: 70%;
   width: 50%;
   border-radius: 15px;
@@ -46,7 +44,7 @@
 
 .project_view_button_active {
   background: hsl(222, 100%, 95%);
-  color: hsl(243, 80%, 62%);
+  color: #4070f4;
 }
 .project_view_button h5 {
   margin-left: 10px;
@@ -139,11 +137,20 @@
 @media screen and (max-width: 768px) {
   .project_view_body {
     font-size: 13px;
-    height: 74%;
+    height: 100%;
   }
   .project_view_container {
-    height: 70%;
-    width: 95%;
+    height: 60vh;
+    width: 30vh;
+  }
+  /* .project_view_container {
+    display: flex;
+    
+   
+  } */
+
+  .project_view_button {
+    margin-top: 20px;
   }
   .project_view_header {
     height: 26%;

@@ -85,14 +85,14 @@ function ProjectView(props) {
                 <div className="lang_heading">Used by </div>
                 <div className="dot">:</div>
                 <div className="lang_list">
-                  <p>{props.lang}</p>
+                  <p className="p_Lang">{props.lang}</p>
                 </div>
               </div>
               <div className="project_view_desc">
                 <div className="desc_heading">Description</div>
                 <div className="dot">:</div>
                 <div className="desc_list">
-                  <p> {props.desc} </p>
+                  <p className="p_Lang"> {props.desc} </p>
                 </div>
               </div>
             </div>

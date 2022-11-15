@@ -45,3 +45,21 @@ color: #fff;
 font-size: 14px;
 margin-left: 20px
 }
+
+@media screen and (max-width: 768px) {
+    .alert{
+        position: fixed;
+        z-index: 101;
+        right: 30%;
+        top: 15%;
+        height: 40px;
+        background-color: #162619;
+        border-radius: 10px;
+        display: none;
+        justify-content: center;
+        align-items: center;
+        padding:  20px 20px 0px 20px;
+        border-left: 5px solid #2ecc71;
+        border-right: 5px solid #2ecc71
+    }
+}
