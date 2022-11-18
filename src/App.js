@@ -21,8 +21,8 @@ function App() {
   useEffect(() => {
     isLoading(false);
     AOS.init({
-      offset: 300,
-      duration: 1000
+      offset: 200,
+      duration: 500
     });
   }, []);
 

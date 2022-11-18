@@ -1,10 +1,14 @@
-import React from "react";
+import React, { useState } from "react";
 import { Element } from "react-scroll";
 import "./Contact.css";
 import Footer from "../Footer/Footer";
 import firebase from "../../FirebaseConfig";
 import myBild from "./moha.awad.png";
+
 function Contact() {
+  const [isSending, setIsSending] = useState(false);
+  const [isSent, setIsSent] = useState(false);
+
   const contactForm = firebase.database().ref("contactMessages");
 
   const contactFormSubmit = () => {
@@ -15,17 +19,13 @@ function Contact() {
     saveMessages(name, email, msg);
     resetForm("contact_form");
 
-    //Display Alert
-    document.querySelector(".alert").classList.add("moveIn");
-    document.querySelector(".alert").style.display = "flex";
-
+    //Display
+    setIsSending(true);
     setTimeout(() => {
-      document.querySelector(".alert").style.display = "none";
-    }, 4000);
-  };
-
-  const resetForm = (id) => {
-    document.getElementById(id).reset();
+      setIsSending(false);
+      setIsSent(true);
+      setTimeout(() => setIsSent(false), 2500);
+    }, 2000);
   };
 
   const saveMessages = (name, email, msg) => {
@@ -39,6 +39,10 @@ function Contact() {
   const getElementVal = (id) => {
     return document.getElementById(id).value;
   };
+  const resetForm = (id) => {
+    document.getElementById(id).reset();
+  };
+
   return (
     <Element id="contact">
       <section
@@ -81,12 +85,12 @@ function Contact() {
               onSubmit={(e) => e.preventDefault()}
             >
               <label>Your name</label>
-              <input class="form-control" required name="name" id="nameField" />
+              <input class="form-control" name="name" id="nameField" />
               <br />
               <label>Your email</label>
               <input
                 class="form-control"
-                required
+                type="email"
                 name="email"
                 id="emailField"
               />
@@ -96,16 +100,25 @@ function Contact() {
                 id="msgContact"
                 class="form-control"
                 name="text"
-                required
-                p
               ></textarea>
               <br />
               <div className="row d-flex justify-content-center align-content-center">
                 <button
-                  class=" p-3  btn btn-primary"
                   type="submit"
                   onClick={contactFormSubmit}
-                >Send</button>
+                  className={isSending || isSent ? "sending" : "noneBtn"}
+                >
+                  <span className="icon material-symbols-outlined">
+                    {isSent ? "check" : "send"}
+                  </span>
+                  <span className="text">
+                    {isSending
+                      ? "Sending..."
+                      : isSent
+                      ? "Sent"
+                      : "Send message"}
+                  </span>
+                </button>
                 <br />
                 <br />
               </div>

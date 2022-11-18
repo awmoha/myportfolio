@@ -51,6 +51,7 @@ body {
 }
 .lookingStrong {
   font-weight: 900;
+  font-family: "Poppins", sans-serif;
 }
 .hr_contact {
   margin-left: 20px;
@@ -58,6 +59,107 @@ body {
   width: 90px;
   color: var(--white-smoke-color);
 }
+form > label {
+  font-family: "Poppins", sans-serif;
+  
+}
+.sending,
+.noneBtn {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 56px;
+  width: 190px;
+  padding: 0px 22px;
+  border: 0;
+  border-radius: 15px;
+  font-family: "Poppins", sans-serif;
+  color: #f7f7f7;
+  background-color: #4070f4;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #4c75f2;
+}
+h3{
+  font-family: "Poppins", sans-serif;
+
+}
+.text {
+  position: absolute;
+  left: 55px;
+  display: block;
+  white-space: nowrap;
+  font-weight: 600;
+  font-size: 15px;
+}
+.icon {
+  font-size: 25px;
+}
+button.sending .text {
+  animation: textAnimation 5s both;
+}
+button.sending .icon {
+  animation: iconAnimation 5s both;
+}
+@keyframes textAnimation {
+  0%,
+  30% {
+    translate: 0 0;
+  }
+  39.9% {
+    translate: 0 100px;
+  }
+  40% {
+    translate: 300px 100px;
+  }
+  40.1% {
+    translate: 300px -60px;
+  }
+  40.2% {
+    translate: 33px -60px;
+  }
+  45% {
+    translate: 33px 0;
+  }
+  95% {
+    translate: 33px 0;
+  }
+  100% {
+    translate: 0 0;
+  }
+}
+@keyframes iconAnimation {
+  0%,
+  5% {
+    translate: 0 0;
+  }
+  20%,
+  30% {
+    translate: -250px 0;
+  }
+  40% {
+    translate: 200px 0px;
+    scale: 2;
+  }
+  40.1% {
+    translate: 200px -60px;
+    scale: 1;
+  }
+  40.2% {
+    translate: 34px -60px;
+  }
+  45%,
+  95% {
+    translate: 34px 0;
+  }
+  100% {
+    translate: 0 0;
+  }
+}
+
 @media screen and (max-width: 1096px) {
   .img_contact {
     color: white;

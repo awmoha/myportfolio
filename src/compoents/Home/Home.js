@@ -1,6 +1,8 @@
 import "./Home.css";
 import animationData from "../../assets/dev.json";
 import Lottie from "react-lottie";
+import resume from "./resume.pdf";
+import { Icon } from "@iconify/react";
 
 export const Home = () => {
   const defaultOptions = {
@@ -11,6 +13,7 @@ export const Home = () => {
       preserveAspectRatio: "xMidYMid slice",
     },
   };
+
   return (
     <>
       <section className="row container-about">
@@ -43,17 +46,30 @@ export const Home = () => {
             <Lottie options={defaultOptions} />
           </div>
         </div>
-        <article className="skills col-12 col-sm-10 col-md-5 col-lg-4 col-xl-3">
+        <button className="download-btn col-12 col-sm-6 col-md-5 col-lg-4 col-xl-2">
+          <a href={resume} download="resume" target="_blank">
+            <span className="span">Download</span>
+            <Icon
+              className="cloud-icon"
+              icon="material-symbols:sim-card-download-outline-rounded"
+              width="40"
+              height="40"
+            ></Icon>
+          </a>
+        </button>
+        {/* <div className="download col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12">
+          <a href={resume} download="resume" target="_blank">
+            <button>Download cv</button>
+          </a>
+        </div> */}
+        <article className="skills col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12">
           <div className="hr">
             <hr></hr>
           </div>
-          <strong className="strong">
-            Working with:
-          </strong>
-          <p>HTML5, CSS3, JavaScript, React, Redux</p>
-          <p>
-            Bootstrap, Sass, SQL, Node.js, express.js, UX-teknik, Agil method,
-            C++/C#, Git
+          <strong className="strong">Working with:</strong>
+          <p className="skillsTest">
+            HTML5, CSS3, JavaScript, React, Redux, Bootstrap, Sass, SQL,
+            Node.js, express.js, UX-teknik, Agil method, C++/C#, Git
           </p>
         </article>
       </section>

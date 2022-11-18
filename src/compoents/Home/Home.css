@@ -36,18 +36,50 @@
   text-decoration: none;
 }
 .hr {
+  margin-top: 10px;
   border-top: 1px solid white;
   width: 90px;
   color: var(--white-smoke-color);
 }
 .skills {
   display: grid;
-  row-gap: 10px;
-  margin-top: 70px;
+  gap: 10px 20px;
+}
+a:link {
+  text-decoration: none;
+}
+.download-btn {
+  display: flex;
+  align-items: center;
+  padding: 22px 40px 22px 40px;
+  overflow: hidden;
+  background-color: #00458e;
+  border: 0;
+  border-radius: 15px;
 }
 
-@media (max-width: 768px) {
+.download-btn span {
+  font-style: normal;
+  font-weight: 400;
+  line-height: 44px;
+  margin-right: 15px;
+  color: aliceblue;
+}
 
+.download-btn .cloud-icon,
+.download-btn span,
+.download-btn,
+.download-btn .check-icon {
+  transition: all 0.5s ease-in-out;
+}
+
+.download-btn:hover {
+  background-color: #4c75f2;
+}
+.download-btn:hover .cloud-icon {
+  transform: scale(1.25);
+}
+@media (max-width: 768px) {
   .about-left {
     padding: 20px;
     text-align: left;
@@ -56,11 +88,10 @@
 
   .container-about {
     display: flex;
-    justify-content: center; 
-   }
+    justify-content: center;
+  }
 
   .about-right img {
     margin: 0 1rem;
   }
 }
-
