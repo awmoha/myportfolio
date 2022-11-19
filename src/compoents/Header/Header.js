@@ -14,21 +14,19 @@ export default function Header({ handleModeChange }) {
     window.addEventListener("scroll", () => {
       var scrolls = window.scrollY;
       if (q) {
-        if (scrolls > 0 && scrolls < 360) {
+        if (scrolls > 0 && scrolls < 900) {
           navhome();
-        } else if (scrolls > 1331 && scrolls < 1954) {
+        } else if (scrolls > 901 && scrolls < 2901) {
           navproj();
-        } else {
+        } else if (scrolls > 2902 && scrolls < 3000) {
           navcontact();
         }
       } else {
-        if (scrolls > 0 && scrolls < 98) {
+        if (scrolls > 0 && scrolls < 900) {
           navhome();
-        } else if (scrolls > 99 && scrolls < 445) {
-          navhome();
-        } else if (scrolls > 446 && scrolls < 1091) {
+        } else if (scrolls > 901 && scrolls < 2901) {
           navproj();
-        } else if (scrolls > 1092 && scrolls < 2091) {
+        } else if (scrolls > 2902 && scrolls < 3000) {
           navcontact();
         }
       }
@@ -106,7 +104,7 @@ export default function Header({ handleModeChange }) {
           ) : (
             <i
               className="fa fa-bars"
-              style={{ fontSize: "25px", color: "#4c75f2" }}
+              style={{ fontSize: "25px", color: "#4070F4" }}
             ></i>
           )}
         </button>

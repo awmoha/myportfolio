@@ -45,6 +45,7 @@
 .project_view_button_active {
   background: hsl(222, 100%, 95%);
   color: #4070f4;
+
 }
 .project_view_button h5 {
   margin-left: 10px;
@@ -141,7 +142,7 @@
   }
   .project_view_container {
     height: 60vh;
-    width: 30vh;
+    width: 40vh;
   }
   /* .project_view_container {
     display: flex;
@@ -151,7 +152,7 @@
 
   .project_view_button {
     margin-top: 20px;
-  }
+ }
   .project_view_header {
     height: 26%;
   }

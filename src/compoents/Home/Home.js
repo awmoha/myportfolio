@@ -15,14 +15,16 @@ export const Home = () => {
   };
 
   return (
-    <>
-      <section className="row container-about">
+    <div id="home">
+      <section className=" row container-about">
         <div className="col-12 col-sm-10 col-md-7 col-lg-8 col-xl-9">
           {/* <span className="purple-text">✋Hello. </span> */}
           <span className="hello">Hello, </span>
           <div className="myText">
-            <div>I am Moha, partly Palistinian, partly Swedish.</div>
-            <div>
+            <div className="myText1">
+              I am Moha, partly Palistinian, partly Swedish.
+            </div>
+            <div className="myText2">
               {" "}
               Living in sunny south Sweden, near the nature and the wonderful
               west coast. I enjoy the peace and harmony out here, it gives me a
@@ -46,9 +48,9 @@ export const Home = () => {
             <Lottie options={defaultOptions} />
           </div>
         </div>
-        <button className="download-btn col-12 col-sm-6 col-md-5 col-lg-4 col-xl-2">
+        <button className="download-btn col-10 col-sm-6 col-md-5 col-lg-4 col-xl-2">
           <a href={resume} download="resume" target="_blank">
-            <span className="span">Download</span>
+            <span className="span">Download CV</span>
             <Icon
               className="cloud-icon"
               icon="material-symbols:sim-card-download-outline-rounded"
@@ -68,11 +70,12 @@ export const Home = () => {
           </div>
           <strong className="strong">Working with:</strong>
           <p className="skillsTest">
-            HTML5, CSS3, JavaScript, React, Redux, Bootstrap, Sass, SQL,
-            Node.js, express.js, UX-teknik, Agil method, C++/C#, Git
+            HTML5, CSS3, JavaScript, React, Redux, Bootstrap, Material-UI "MUI",
+            Sass, SQL, Node.js, Swagger, express.js, firebase, UX-teknik, Agil
+            method, Git, and good skills in C++/C#, TypeScript,
           </p>
         </article>
       </section>
-    </>
+    </div>
   );
 };

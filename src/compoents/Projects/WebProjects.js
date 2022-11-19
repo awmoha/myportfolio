@@ -69,8 +69,8 @@ import sp13 from "../../assets/Projects/web/School_Project/13.png"
 const WebProjects = [
   
     {
-      title: "adidas website",
-      img: aw,
+      title: "Adidas website",
+      img: aw2,
       desc:
         "Another vision of the adidas website.",
       lang: "HTML, Css, Bootstrap, javascript",
@@ -96,7 +96,7 @@ const WebProjects = [
       list: [qr1, qr2, qr3,]
     },
     {
-      title: "fetch React",
+      title: "Fetch React",
       img: fr,
       desc:
        "My task was to create a forum that contains posts and comments. All of these should be retrieved from the following API endpoints.",
@@ -123,7 +123,7 @@ const WebProjects = [
       list:[hs1,hs2,hs3,hs4,hs5,hs6,hs7,hs8,hs9,hs10]
     },
     {
-      title: "online quiz",
+      title: "Online quiz",
       img: oq,
       desc:
       "An assignment in the course JavaScript, Frontend Developer. Create a quiz with 7 questions that the user can answer and then get feedback on the result at the end of the quiz.",
@@ -132,7 +132,7 @@ const WebProjects = [
       list: [oq1, oq2, oq3, oq4, oq5, oq6]
     },
     {
-      title: "school application",
+      title: "School application",
       img: sp,
       desc:
       "My task was to manage students applying for post-secondary education and match them with the right schools. Develop an application that facilitates the work.", 

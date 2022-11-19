@@ -14,7 +14,7 @@ h1 {
 
 .projectContainer__title--active {
   text-align: center;
-  border-bottom: 2px solid hsl(243, 80%, 62%);
+  border-bottom: 2px solid #4c75f2;
   padding: 12px 24px;
   color: white;
 }

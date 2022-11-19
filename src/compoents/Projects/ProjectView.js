@@ -67,13 +67,13 @@ function ProjectView(props) {
               onClick={() => setChosen(true)}
               className={chosen ? "project_view_button_active" : ""}
             >
-              overview
+              Overview
             </h5>
             <h5
               className={chosen ? "" : "project_view_button_active"}
               onClick={() => setChosen(false)}
             >
-              screenshot
+              Screenshot
             </h5>
           </div>
         </div>

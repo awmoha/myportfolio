@@ -31,7 +31,7 @@ const Projects = () => {
               data-aos="fade-up"
               data-aos-delay="200"
             >
-              web 
+              Web 
             </h4>
           </Link>
           <Link to="project_scroll" smooth={true} duration={500}>
@@ -43,7 +43,7 @@ const Projects = () => {
               data-aos="fade-up"
               data-aos-delay="200"
             >
-              mobile 
+              Mobile 
             </h4>
           </Link>
         </div>
