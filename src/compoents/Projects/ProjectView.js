@@ -82,15 +82,13 @@ function ProjectView(props) {
           {chosen ? (
             <div>
               <div className="project_view_lang">
-                <div className="lang_heading">Used by </div>
-                <div className="dot">:</div>
+                <div className="lang_heading">Code : </div>
                 <div className="lang_list">
                   <p className="p_Lang">{props.lang}</p>
                 </div>
               </div>
               <div className="project_view_desc">
-                <div className="desc_heading">Description</div>
-                <div className="dot">:</div>
+                <div className="desc_heading">Description :</div>
                 <div className="desc_list">
                   <p className="p_Lang"> {props.desc} </p>
                 </div>

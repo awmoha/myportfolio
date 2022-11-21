@@ -1,10 +1,10 @@
-import aw from "../../assets/Projects/web/adidas_website/1.png";
-import aw1 from  "../../assets/Projects/web/adidas_website/1.png";
-import aw2 from "../../assets/Projects/web/adidas_website/2.png";
-import aw3 from "../../assets/Projects/web/adidas_website/3.png";
-import aw4 from "../../assets/Projects/web/adidas_website/4.png";
-import aw5 from "../../assets/Projects/web/adidas_website/5.png";
-import aw6 from "../../assets/Projects/web/adidas_website/6.png";
+import aw from "../../assets/Projects/web/anotherNike_website/1.png"
+import aw1 from  "../../assets/Projects/web/anotherNike_website/1.png"
+import aw2 from "../../assets/Projects/web/anotherNike_website/2.png"
+import aw3 from "../../assets/Projects/web/anotherNike_website/3.png"
+import aw4 from "../../assets/Projects/web/anotherNike_website/4.png"
+import aw5 from "../../assets/Projects/web/anotherNike_website/5.png"
+import aw6 from "../../assets/Projects/web/anotherNike_website/6.png"
 
 import nw from "../../assets/Projects/web/Nike_website/1.png"
 import nw1 from "../../assets/Projects/web/Nike_website/1.png"
@@ -69,19 +69,19 @@ import sp13 from "../../assets/Projects/web/School_Project/13.png"
 const WebProjects = [
   
     {
-      title: "Adidas website",
+      title: "Nike website 1",
       img: aw2,
       desc:
-        "Another vision of the adidas website.",
+        "Another vision of Nike website.",
       lang: "HTML, Css, Bootstrap, javascript",
       path: "../../assets/Projects/web/adidas_website/",
-      list: [aw1, aw2, aw3, aw4, aw5, aw6]
+      list: [aw, aw2, aw3, aw4, aw5, aw6]
     },
     {
-      title: "Nike website",
+      title: "Nike website 2",
       img:  nw,
       desc:
-        "Another vision of the Nike website, it is similar to the adidas website but more effects.",
+        "Another vision of Nike website, it is similar to the adidas website but more effects.",
       lang: "HTML, Css, Bootstrap, javascript",
       path: "../../assets/Projects/web/Nike_website/",
       list: [ nw1,  nw2,  nw3,  nw4,]
