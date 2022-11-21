@@ -48,7 +48,7 @@ export const Home = () => {
             <Lottie options={defaultOptions} />
           </div>
         </div>
-        <button className="download-btn col-10 col-sm-6 col-md-5 col-lg-4 col-xl-2">
+        <button className="download-btn col-10 col-sm-6 col-md-4 col-lg-4 col-xl-3">
           <a href={resume} download="resume" target="_blank">
             <span className="span">Download CV</span>
             <Icon

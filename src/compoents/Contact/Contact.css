@@ -40,6 +40,7 @@ body {
 }
 .form-control {
   background-color: rgb(238, 238, 225);
+  border-radius: 15px;
 }
 .contact_me {
   margin-top: 10px;

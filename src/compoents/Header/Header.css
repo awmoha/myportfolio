@@ -40,11 +40,14 @@ h5:hover {
   background: rgba(76, 117, 242, 0.06274509803921569);
   color: #4c75f2;
   padding: 0.5rem;
+  border-radius: 15px;
 }
 .nav-active {
   background: rgba(76, 117, 242, 0.06274509803921569);
   color: #4c75f2;
   padding: 0.5rem;
+  border-radius: 15px;
+
 }
 .mobile_view {
   position: fixed;
