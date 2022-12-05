@@ -1,4 +1,17 @@
 import React, { useState } from "react";
+import {
+  Button,
+  Dialog,
+  DialogTitle,
+  DialogContent,
+  DialogActions,
+  DialogContentText,
+  TextField,
+  Select,
+  MenuItem,
+  InputLabel,
+  FormControl,
+} from "@material-ui/core";
 import { SRLWrapper } from "simple-react-lightbox";
 import "./ProjectView.css";
 
@@ -49,64 +62,66 @@ function ProjectView(props) {
       id="select"
     >
       <div className="project_view_container">
-        <div className="project_view_header">
-          <div className="project_view_header_1">
-            <div className="project_view_name">{props.title}</div>
-            <div
-              className="project_view_close"
-              onClick={() => props.handleChange()}
-            >
-              <i
-                className="fa fa-times"
-                style={{ fontSize: "25px", color: "red" }}
-              ></i>
+        <DialogContent>
+          <div>
+            <div className="project_view_header_1">
+              <DialogTitle>
+                <div className="project_view_name">{props.title}</div>
+              </DialogTitle>
+              <div
+                className="project_view_close"
+                onClick={() => props.handleChange()}
+              >
+                <i
+                  className="fa fa-times"
+                  style={{ fontSize: "25px", color: "red" }}
+                ></i>
+              </div>
+            </div>
+            <div className="project_view_button">
+              <h5
+                onClick={() => setChosen(true)}
+                className={chosen ? "project_view_button_active" : ""}
+              >
+                Overview
+              </h5>
+              <h5
+                className={chosen ? "" : "project_view_button_active"}
+                onClick={() => setChosen(false)}
+              >
+                Screenshot
+              </h5>
             </div>
           </div>
-          <div className="project_view_button">
-            <h5
-              onClick={() => setChosen(true)}
-              className={chosen ? "project_view_button_active" : ""}
-            >
-              Overview
-            </h5>
-            <h5
-              className={chosen ? "" : "project_view_button_active"}
-              onClick={() => setChosen(false)}
-            >
-              Screenshot
-            </h5>
-          </div>
-        </div>
+        </DialogContent>
 
         <div className="project_view_body">
-          {chosen ? (
-            <div>
-              <div className="project_view_lang">
-                <div className="lang_heading">Code : </div>
-                <div className="lang_list">
-                  <p className="p_Lang">{props.lang}</p>
+          <DialogContent>
+            {chosen ? (
+              <div>
+                <div className="project_view_lang">
+                  <strong>Code: </strong>
+                  <p>{props.lang}</p>
+                </div>
+                <div className="project_view_desc">
+                  <strong>Description:</strong>
+                  <p> {props.desc} </p>
                 </div>
               </div>
-              <div className="project_view_desc">
-                <div className="desc_heading">Description :</div>
-                <div className="desc_list">
-                  <p className="p_Lang"> {props.desc} </p>
+            ) : (
+              <SRLWrapper options={options}>
+                <div className="project_view_screenshot" id="style-5">
+                  {props.list.map((val, index) => (
+                    <div className="screenshot_container" key={index}>
+                      <a href={val}>
+                        <img src={val} alt="" />
+                      </a>
+                    </div>
+                  ))}
                 </div>
-              </div>
-            </div>
-          ) : (
-            <SRLWrapper options={options}>
-              <div className="project_view_screenshot" id="style-5">
-                {props.list.map((val, index) => (
-                  <div className="screenshot_container" key={index}>
-                    <a href={val}>
-                      <img src={val} alt="" />
-                    </a>
-                  </div>
-                ))}
-              </div>
-            </SRLWrapper>
-          )}
+              </SRLWrapper>
+            )}
+          </DialogContent>
         </div>
       </div>
     </div>

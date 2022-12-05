@@ -43,12 +43,12 @@ export const Home = () => {
           </div>
         </div>
 
-        <div className="col-12 col-sm-10 col-md-5 col-lg-4 col-xl-3">
+        <div className="col-12 col-sm-10 col-md-8 col-lg-9 col-xl-3">
           <div className="img-fluid" data-aos="fade-up">
             <Lottie options={defaultOptions} />
           </div>
         </div>
-        <button className="download-btn col-10 col-sm-6 col-md-4 col-lg-4 col-xl-3">
+        <button className="download-btn col-10 col-sm-6 col-md-12 col-lg-4 col-xl-3">
           <a href={resume} download="resume" target="_blank">
             <span className="span">Download CV</span>
             <Icon

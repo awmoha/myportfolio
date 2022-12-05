@@ -1,5 +1,18 @@
 import React, { useState } from "react";
 import { Element } from "react-scroll";
+import {
+  Button,
+  Dialog,
+  DialogTitle,
+  DialogContent,
+  DialogActions,
+  DialogContentText,
+  TextField,
+  Select,
+  MenuItem,
+  InputLabel,
+  FormControl,
+} from "@material-ui/core";
 import ProjectView from "./ProjectView";
 const ProjectUI = (props) => {
   const [view, setView] = useState(false);
@@ -20,33 +33,41 @@ const ProjectUI = (props) => {
   function handleChange() {
     setView(!view);
   }
-
+  const [showDataText, setShowDataText] = useState(false);
+  const handleClickOpenText = () => {
+    setShowDataText(true);
+  };
+  const handleClickCloseText = () => {
+    setShowDataText(false);
+  };
   return (
     <>
-      {view ? (
-        <ProjectView
-          display={view}
-          handleChange={handleChange}
-          title={title}
-          lang={lang}
-          desc={desc}
-          path={path}
-          list={list}
-        />
-      ) : (
-        ""
-      )}
+      <Dialog open={showDataText} onClose={handleClickCloseText}>
+        {view ? (
+          <ProjectView
+            display={view}
+            handleChange={handleChange}
+            title={title}
+            lang={lang}
+            desc={desc}
+            path={path}
+            list={list}
+          />
+        ) : (
+          ""
+        )}
+      </Dialog>
       <div
         data-aos="fade-up"
         class="project_width"
         onClick={() =>
           setData(props.title, props.lang, props.desc, props.path, props.list)
         }
+       
       >
-        <Element id="project_scroll">
+        <Element id="project_scroll" onClick={handleClickOpenText}>
           <div className="project_box">
             <div className="project_img">
-              <div className="blackdrop"></div>
               <img src={props.img} alt={props.title} />
             </div>
             <h6 className="project_title">{props.title}</h6>
