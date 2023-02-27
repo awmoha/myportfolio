@@ -4,6 +4,7 @@ import "./Contact.css";
 import Footer from "../Footer/Footer";
 import firebase from "../../FirebaseConfig";
 import myBild from "./moha.awad.png";
+import { Box, Grid } from "@material-ui/core";
 
 function Contact() {
   const [isSending, setIsSending] = useState(false);
@@ -11,7 +12,11 @@ function Contact() {
 
   const contactForm = firebase.database().ref("contactMessages");
 
-  const contactFormSubmit = () => {
+  const contactFormSubmit = (event) => {
+    event.preventDefault();
+    if (!document.getElementById("contact_form").checkValidity()) {
+      return;
+    }
     var name = getElementVal("nameField");
     var email = getElementVal("emailField");
     var msg = getElementVal("msgContact");
@@ -45,10 +50,7 @@ function Contact() {
 
   return (
     <Element id="contact">
-      <section
-        className="row img_contact col-12 col-sm-7 col-md-12 col-lg-12 "
-        data-aos="fade-up"
-      >
+      <Box className="row img_contact" data-aos="fade-up">
         <h3 className="col-12">Contact</h3>
         <strong className="col-12">Mohammad Awad</strong>
         <img
@@ -60,18 +62,18 @@ function Contact() {
           mt-5
         />
 
-        <span className="lookingStrong col-12 mt-5">
+        {/* <Box className="lookingStrong col-12 mt-5">
           Looking för internship
-        </span>
-        <div className="hr_contact  mt-3">
+        </Box> */}
+        {/* <div className="hr_contact  mt-3">
           <hr></hr>
-        </div>
+        </div> */}
         <div className="col-12">
           <Footer />
         </div>
-      </section>
+      </Box>
 
-      <div
+      <Box
         class="container mt-5 col-10 col-sm-7 col-md-6 col-lg-5 col-xl-6"
         data-aos="fade-up"
       >
@@ -82,10 +84,11 @@ function Contact() {
             <form
               id="contact_form"
               className="contact_form"
-              onSubmit={(e) => e.preventDefault()}
+              onSubmit={contactFormSubmit}
+              novalidate
             >
               <label>Your name</label>
-              <input class="form-control" name="name" id="nameField" />
+              <input class="form-control" name="name" id="nameField" required />
               <br />
               <label>Your email</label>
               <input
@@ -93,6 +96,7 @@ function Contact() {
                 type="email"
                 name="email"
                 id="emailField"
+                required
               />
               <br />
               <label>Your message</label>
@@ -100,12 +104,12 @@ function Contact() {
                 id="msgContact"
                 class="form-control"
                 name="text"
+                required
               ></textarea>
               <br />
               <div className="row d-flex justify-content-center align-content-center">
                 <button
                   type="submit"
-                  onClick={contactFormSubmit}
                   className={isSending || isSent ? "sending" : "noneBtn"}
                 >
                   <span className="icon material-symbols-outlined">
@@ -119,13 +123,11 @@ function Contact() {
                       : "Send message"}
                   </span>
                 </button>
-                <br />
-                <br />
               </div>
             </form>
           </div>
         </div>
-      </div>
+      </Box>
     </Element>
   );
 }

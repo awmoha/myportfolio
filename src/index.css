@@ -76,6 +76,10 @@ small {
 .dark-mode .project_view_body div {
   color: var(--black-color-bg);
 }
+.dark-mode .dialogDocs{
+  background-color: var(--white-color-smoke-bg);
+color: #00f2fe;
+}
 .dark-mode .p_Lang {
   color: var(--black-color-bg);
 }
@@ -94,7 +98,10 @@ small {
 .white-mode .myText2 {
   color: var(--black-color-bg);
 }
+.white-mode.dialogDocs{
+  background-color: var(--white-color-smoke-bg);
 
+}
 .white-mode .h1_Project {
   color: var(--black-color-bg);
 }

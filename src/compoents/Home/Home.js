@@ -1,7 +1,6 @@
 import "./Home.css";
 import animationData from "../../assets/dev.json";
 import Lottie from "react-lottie";
-import resume from "./resume.pdf";
 import { Icon } from "@iconify/react";
 
 export const Home = () => {
@@ -43,12 +42,12 @@ export const Home = () => {
           </div>
         </div>
 
-        <div className="col-12 col-sm-10 col-md-8 col-lg-9 col-xl-3">
+        <div className="col-12 col-sm-10 col-md-8 col-lg-9 col-xl-2">
           <div className="img-fluid" data-aos="fade-up">
             <Lottie options={defaultOptions} />
           </div>
         </div>
-        <button className="download-btn col-10 col-sm-6 col-md-12 col-lg-4 col-xl-3">
+        {/* <button className="download-btn col-10 col-sm-6 col-md-12 col-lg-4 col-xl-3">
           <a href={resume} download="resume" target="_blank">
             <span className="span">Download CV</span>
             <Icon
@@ -58,7 +57,8 @@ export const Home = () => {
               height="40"
             ></Icon>
           </a>
-        </button>
+        </button> */}
+
         {/* <div className="download col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12">
           <a href={resume} download="resume" target="_blank">
             <button>Download cv</button>
@@ -70,9 +70,8 @@ export const Home = () => {
           </div>
           <strong className="strong">Working with:</strong>
           <p className="skillsTest">
-            HTML5, CSS3, JavaScript, React, Redux, Bootstrap, Material-UI "MUI",
-            Sass, SQL, Node.js, Swagger, express.js, firebase, UX-teknik, Agil
-            method, Git, and good skills in C++/C#, TypeScript,
+            HTML5, CSS3, JavaScript, React.js & React.native, SQL, Node.js, Git, and good skills in
+            C++/C# and TypeScript.
           </p>
         </article>
       </section>

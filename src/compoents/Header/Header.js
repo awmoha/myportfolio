@@ -2,14 +2,66 @@ import "./Header.css";
 import { useState, useEffect } from "react";
 import { Link } from "react-scroll";
 import "@theme-toggles/react/css/Classic.css";
+import resume from "./resume.pdf";
+import gokaya from "./gokaya.pdf";
+import { Icon } from "@iconify/react";
+
+import {
+  List,
+  Box,
+  Card,
+  Container,
+  DialogTitle,
+  Dialog,
+  DialogContent,
+  DialogContentText,
+  IconButton,
+  Button,
+  makeStyles,
+  ListItem,
+  MenuItem,
+  Grid,
+  Typography,
+} from "@material-ui/core";
 import { Classic } from "@theme-toggles/react";
+import { height } from "@mui/system";
+const useStyles = makeStyles((theme) => ({
+  customDialogMobil: {
+    "& .MuiPaper-root": {
+      backgroundColor: "black",
+      maxWidth: "none",
+      padding: "20px",
+    },
+  },
+  a: {
+    color: "white",
+  },
+  mt4: {
+    marginTop: theme.spacing(4),
+  },
+  mt2: {
+    marginTop: theme.spacing(2),
+  },
+  close: {
+    display: "flex",
+    justifyContent: "right",
+    padding: 10,
+  },
+}));
 export default function Header({ handleModeChange }) {
+  const classes = useStyles();
   const [show, setShow] = useState(false);
   const [home, setHome] = useState(true);
   const [proj, setProj] = useState(false);
   const [contacts, setContact] = useState(false);
+  const [showDataText, setShowDataText] = useState(false);
   const q = window.matchMedia("(max-width: 768px)").matches;
-
+  const handleClickOpenText = () => {
+    setShowDataText(true);
+  };
+  const handleClickCloseText = () => {
+    setShowDataText(false);
+  };
   useEffect(() => {
     window.addEventListener("scroll", () => {
       var scrolls = window.scrollY;
@@ -57,6 +109,10 @@ export default function Header({ handleModeChange }) {
     setContact(true);
     setShow(false);
   }
+  function navdocs() {
+   
+    setShow(false);
+  }
 
   return (
     <div className="header">
@@ -67,7 +123,10 @@ export default function Header({ handleModeChange }) {
         </h3>
       </div>
       <div onClick={handleModeChange}>
-        <Classic onToggle={() => document.body.classList.toggle("dark")} />
+        <Classic
+          style={{ color: "white" }}
+          onToggle={() => document.body.classList.toggle("dark")}
+        />
       </div>
       <div className="header_right">
         <Link to="home" smooth={true} duration={900}>
@@ -88,6 +147,9 @@ export default function Header({ handleModeChange }) {
             Contact
           </h5>
         </Link>
+        <h5 smooth={true} onClick={handleClickOpenText}>
+          Docs
+        </h5>{" "}
       </div>
 
       <div className="toggleButton">
@@ -109,7 +171,6 @@ export default function Header({ handleModeChange }) {
           )}
         </button>
       </div>
-
       <div className={show ? "show" : "mobile_view"}>
         <Link to="home" smooth={true} duration={900}>
           <h5 className={home ? "nav-active" : ""} onClick={() => navhome()}>
@@ -129,6 +190,88 @@ export default function Header({ handleModeChange }) {
             Contact
           </h5>
         </Link>
+          <div onClick={navdocs}>
+          <h5 onClick={handleClickOpenText}>Docs</h5>
+          </div>
+        {showDataText && (
+          <Box>
+            <Dialog
+              open={showDataText}
+              onClose={handleClickCloseText}
+              className={classes.customDialogMobil}
+            >
+              <Box className={classes.close}>
+                <i
+                  onClick={handleClickCloseText}
+                  className="fa fa-times"
+                  style={{ fontSize: "25px", color: "red" }}
+                ></i>
+              </Box>
+              <Grid container spacing={3}>
+                <Grid item sm={12} md={6}>
+                  <Box>
+                    <DialogTitle>CV and references</DialogTitle>
+                    <DialogContent className={classes.mt4}>
+                      <Button
+                        variant="contained"
+                        style={{ backgroundColor: "#4070F4" }}
+                      >
+                        {" "}
+                        <a
+                          href={resume}
+                          download="Mohammad awad CV"
+                          target="_blank"
+                          className={classes.a}
+                        >
+                          Download
+                          <Icon
+                            className="cloud-icon"
+                            icon="material-symbols:sim-card-download-outline-rounded"
+                            width="30"
+                            height="30"
+                            color="white"
+                          ></Icon>
+                        </a>
+                      </Button>
+                    </DialogContent>
+                  </Box>
+                </Grid>
+                <Grid item sm={12} md={6}>
+                  <Box>
+                    <DialogTitle> Internship Review</DialogTitle>
+                    {/* <DialogContent>
+                      Here is my LIA certification with Gokaya
+                    </DialogContent> */}
+
+                    <DialogContent className={classes.mt4}>
+                      <Button
+                        variant="contained"
+                        style={{ backgroundColor: "#4070F4" }}
+                      >
+                        <a
+                          href={gokaya}
+                          download="Internship Review"
+                          target="_blank"
+                          className={classes.a}
+                        >
+                          {" "}
+                          Download
+                          <Icon
+                            className="cloud-icon"
+                            icon="material-symbols:sim-card-download-outline-rounded"
+                            width="30"
+                            height="30"
+                            color="white"
+                          ></Icon>
+                        </a>
+                      </Button>
+                    </DialogContent>
+                  </Box>
+                </Grid>
+              </Grid>
+            </Dialog>
+          </Box>
+        )}
       </div>
     </div>
   );

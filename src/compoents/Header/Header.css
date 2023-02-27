@@ -27,6 +27,9 @@
   padding-right: 10px;
 }
 
+.dialogDocs {
+}
+
 h5 {
   margin-left: 20px;
   font-family: "Poppins", sans-serif;
@@ -47,7 +50,6 @@ h5:hover {
   color: #4c75f2;
   padding: 0.5rem;
   border-radius: 15px;
-
 }
 .mobile_view {
   position: fixed;
@@ -96,6 +98,9 @@ button {
     margin-top: 40px;
     color: #6c757d;
   }
+  .dropdown-content button {
+    font-size: 20px;
+  }
   .show {
     display: block;
     position: fixed;
@@ -104,7 +109,7 @@ button {
     right: 0;
     background: #fff;
     color: #fff;
-    height: 50%;
+    height: 6firebase 0%;
     width: 45%;
     padding: 2rem;
     transition: 0.5s;

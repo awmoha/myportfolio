@@ -10,13 +10,43 @@ import {
   Select,
   MenuItem,
   InputLabel,
-  FormControl,
+  makeStyles,
+  Grid,
+  Box,
+  Typography,
 } from "@material-ui/core";
 import { SRLWrapper } from "simple-react-lightbox";
 import "./ProjectView.css";
-
-function ProjectView(props) {
+const useStyles = makeStyles((theme) => ({
+  customDialogMobil: {
+    "& .MuiPaper-root": {
+      backgroundColor: "black",
+      maxWidth: "none",
+      padding: "20px",
+    },
+  },
+  a: {
+    color: "white",
+  },
+  mt4: {
+    marginTop: theme.spacing(4),
+  },
+  mt2: {
+    marginTop: theme.spacing(2),
+  },
+  close: {
+    display: "flex",
+    justifyContent: "right",
+    padding: 10,
+  },
+}));
+function ProjectView(props, handleClickCloseText) {
+  const classes = useStyles();
   const [chosen, setChosen] = useState(true);
+  const [closeModal, setCloseModag] = useState(false);
+  // const handleClickCloseText = () => {
+  //   setCloseModag(true);
+  // };
 
   window.onclick = function (event) {
     const modal = document.getElementById("select");
@@ -63,51 +93,61 @@ function ProjectView(props) {
     >
       <div className="project_view_container">
         <DialogContent>
-          <div>
-            <div className="project_view_header_1">
-              <DialogTitle>
-                <div className="project_view_name">{props.title}</div>
-              </DialogTitle>
+          <Box>
+            <Box item xs={4} className={classes.close}>
               <div
                 className="project_view_close"
-                onClick={() => props.handleChange()}
+                onClick={props.handleClickCloseText}
               >
                 <i
                   className="fa fa-times"
                   style={{ fontSize: "25px", color: "red" }}
                 ></i>
               </div>
-            </div>
-            <div className="project_view_button">
-              <h5
-                onClick={() => setChosen(true)}
-                className={chosen ? "project_view_button_active" : ""}
-              >
-                Overview
-              </h5>
-              <h5
-                className={chosen ? "" : "project_view_button_active"}
-                onClick={() => setChosen(false)}
-              >
-                Screenshot
-              </h5>
-            </div>
-          </div>
+            </Box>
+            <Grid container spacing={2}>
+              <Grid item xs={12}>
+                <div className="project_view_button">
+                  <Typography
+                    variant="h5"
+                    onClick={() => setChosen(true)}
+                    className={chosen ? "project_view_button_active" : ""}
+                  >
+                    Overview
+                  </Typography>
+                  <Typography
+                    variant="h5"
+                    className={chosen ? "" : "project_view_button_active"}
+                    onClick={() => setChosen(false)}
+                  >
+                    Screenshot
+                  </Typography>
+                </div>
+              </Grid>
+            </Grid>
+          </Box>
         </DialogContent>
 
         <div className="project_view_body">
           <DialogContent>
             {chosen ? (
-              <div>
-                <div className="project_view_lang">
-                  <strong>Code: </strong>
-                  <p>{props.lang}</p>
-                </div>
-                <div className="project_view_desc">
-                  <strong>Description:</strong>
-                  <p> {props.desc} </p>
-                </div>
-              </div>
+              <Box>
+                <Grid container spacing={2}>
+                  <Grid item sm={12} md={6}>
+                    <div className="project_view_lang">
+                      <strong>Code: </strong>
+                      <p>{props.lang}</p>
+                    </div>
+                  </Grid>
+
+                  <Grid item sm={12} md={6}>
+                    <div className="project_view_desc">
+                      <strong>Description:</strong>
+                      <p> {props.desc} </p>
+                    </div>
+                  </Grid>
+                </Grid>
+              </Box>
             ) : (
               <SRLWrapper options={options}>
                 <div className="project_view_screenshot" id="style-5">

@@ -5,22 +5,24 @@ import todoLi3 from "../../assets/Projects/mobil/Todo_List/3.png";
 import todoLi4 from "../../assets/Projects/mobil/Todo_List/4.png";
 import todoLi5 from "../../assets/Projects/mobil/Todo_List/5.png";
 
-import ba from "../../assets/Projects/mobil/Bank_atm/1.png";
-import ba1 from "../../assets/Projects/mobil/Bank_atm/1.png";
-import ba2 from "../../assets/Projects/mobil/Bank_atm/2.png";
-import ba3 from "../../assets/Projects/mobil/Bank_atm/3.png";
-import ba4 from "../../assets/Projects/mobil/Bank_atm/4.png";
-import ba5 from "../../assets/Projects/mobil/Bank_atm/5.png";
+import insta from "../../assets/Projects/mobil/Instagram/1.png";
+import insta1 from "../../assets/Projects/mobil/Instagram/1.png";
+import insta2 from "../../assets/Projects/mobil/Instagram/2.png";
+import insta3 from "../../assets/Projects/mobil/Instagram/3.png";
+import insta4 from "../../assets/Projects/mobil/Instagram/4.png";
+import insta5 from "../../assets/Projects/mobil/Instagram/5.png";
+import insta6 from "../../assets/Projects/mobil/Instagram/6.png";
+import insta7 from "../../assets/Projects/mobil/Instagram/7.png";
+
+import gm0 from "../../assets/Projects/mobil/Gmail/0.png"
+import gm4 from "../../assets/Projects/mobil/Gmail/4.png"
+import gm5 from "../../assets/Projects/mobil/Gmail/5.png"
+import gm6 from "../../assets/Projects/mobil/Gmail/6.png"
+import gm7 from "../../assets/Projects/mobil/Gmail/7.png"
+
+
 
 const MobileProjects = [
-  {
-    title: "Bank ATM",
-    img: ba,
-    desc: "My task is to create an ATM application using Redux.",
-    lang: "HTML, CSS, Javascript, React, Redux",
-    path: "../../assets/Projects/mobil/Bank_atm",
-    list: [ba1, ba2, ba3, ba4, ba5],
-  },
   {
     title: "Todo List",
     img: todoLi3,
@@ -29,6 +31,22 @@ const MobileProjects = [
     path: "../../assets/Projects/mobil/Todo_List",
     list: [todoLi1, todoLi2, todoLi3, todoLi4, todoLi5],
   },
+  {
+    title: "Instagram clone",
+    img: insta,
+    desc: "tried to build similar instagram.",
+    lang: "HTML, Css, Javascript, React, Redux",
+    path: "../../assets/Projects/mobil/Instagram",
+    list: [insta1, insta2, insta3, insta4, insta5, insta6, insta7],
+  },
+  // {
+  //   title: "Gmail clone",
+  //   img: gm0,
+  //   desc: "tried to build similar Gmail.",
+  //   lang: "HTML, Css, Javascript, React, Redux",
+  //   path: "../../assets/Projects/mobil/Gmail",
+  //   list: [gm4, gm5, gm6, gm7],
+  // },
 ];
 
 export default MobileProjects;

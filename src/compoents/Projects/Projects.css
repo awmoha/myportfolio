@@ -31,30 +31,31 @@ h1 {
   transition: 0.5s;
   
 } */
-
+.text_title_Projects {
+  margin: 0rem 1rem;
+}
 .projects_container {
   display: grid;
   justify-content: center;
   justify-items: center;
   grid-template-columns: repeat(3, 1fr);
-  gap: 1.5rem;
+  gap: 4.5rem;
   row-gap: 10rem;
+  margin: 0rem 2rem;
 }
 .project_title {
   color: white;
-}
-
-.project_box {
-  width: 90%;
-  position: relative;
-  border-radius: 10px;
-  transition: 0.5s;
+  display: grid;
+  justify-content: center;
+  justify-items: center;
 }
 
 .project_img img {
   height: 100%;
   width: 100%;
   border-radius: 15px;
+  object-fit: cover;
+
 }
 
 .project_width:hover {
@@ -89,5 +90,4 @@ h1 {
     display: flex;
     justify-content: center;
   }
-  
 }

@@ -1,7 +1,6 @@
-
 .social-media a img {
   height: 40px;
-  margin: 0px 0px 20px 20px;
+  margin: 20px 20px 0px 0px;
   cursor: pointer;
 }
 @media screen and (max-width: 1096px) {

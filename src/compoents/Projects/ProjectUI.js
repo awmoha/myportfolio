@@ -10,11 +10,39 @@ import {
   TextField,
   Select,
   MenuItem,
-  InputLabel,
+  makeStyles,
   FormControl,
+  Card,
+  CardActions,
+  CardMedia,
+  CardContent,
+  Typography,
+  Box,
 } from "@material-ui/core";
 import ProjectView from "./ProjectView";
+
+const useStyles = makeStyles((theme) => ({
+  customDialogMobil: {
+    "& .MuiPaper-root": {
+      backgroundColor: "black",
+      maxWidth: "500px",
+      width: "100%",
+      padding: "20px",
+    },
+  },
+  a: {
+    color: "white",
+  },
+  mt4: {
+    marginTop: theme.spacing(4),
+  },
+  mt2: {
+    marginTop: theme.spacing(2),
+  },
+}));
 const ProjectUI = (props) => {
+  const classes = useStyles();
+
   const [view, setView] = useState(false);
   const [title, setTitle] = useState("");
   const [desc, setDesc] = useState("");
@@ -42,7 +70,11 @@ const ProjectUI = (props) => {
   };
   return (
     <>
-      <Dialog open={showDataText} onClose={handleClickCloseText}>
+      <Dialog
+        open={showDataText}
+        onClose={handleClickCloseText}
+        className={classes.customDialogMobil}
+      >
         {view ? (
           <ProjectView
             display={view}
@@ -52,6 +84,7 @@ const ProjectUI = (props) => {
             desc={desc}
             path={path}
             list={list}
+            handleClickCloseText={handleClickCloseText}
           />
         ) : (
           ""
@@ -63,15 +96,19 @@ const ProjectUI = (props) => {
         onClick={() =>
           setData(props.title, props.lang, props.desc, props.path, props.list)
         }
-       
       >
-        <Element id="project_scroll" onClick={handleClickOpenText}>
-          <div className="project_box">
-            <div className="project_img">
+        <Element>
+          <CardActions className="project_box" onClick={handleClickOpenText}>
+            <Box className="project_img">
               <img src={props.img} alt={props.title} />
-            </div>
-            <h6 className="project_title">{props.title}</h6>
-          </div>
+            </Box>
+          </CardActions>
+          <CardContent>
+            <Typography className="project_title" variant="h6">
+              {props.title}
+            </Typography>
+
+          </CardContent>
         </Element>
       </div>
     </>

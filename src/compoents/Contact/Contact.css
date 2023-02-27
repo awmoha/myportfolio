@@ -23,6 +23,8 @@
 
 .container {
   background-color: whitesmoke;
+  border-radius: 15px;
+
 }
 
 .moha_img {
@@ -30,13 +32,16 @@
   background-position: center;
   background-size: 15rem;
   background-repeat: no-repeat;
+  border-radius: 15px;
+
 }
 body {
   margin: 0px 0px 50px 0px;
   background-color: #0d1117;
 }
 #contact {
-  margin: 0px 0px 20px 0px;
+
+  margin: 0px 0px 10px 0px;
 }
 .form-control {
   background-color: rgb(238, 238, 225);
@@ -48,12 +53,14 @@ body {
 .img_contact {
   color: white;
   position: absolute;
-  margin: 3rem 0rem;
+  margin: 0rem 2rem;
+
 }
-.lookingStrong {
-  font-weight: 900;
+/* .lookingStrong {
+  
+  font-weight: 700;
   font-family: "Poppins", sans-serif;
-}
+} */
 .hr_contact {
   margin-left: 20px;
   border-top: 1px solid white;
@@ -62,7 +69,6 @@ body {
 }
 form > label {
   font-family: "Poppins", sans-serif;
-  
 }
 .sending,
 .noneBtn {
@@ -84,9 +90,8 @@ form > label {
 button:hover {
   background-color: #4c75f2;
 }
-h3{
+h3 {
   font-family: "Poppins", sans-serif;
-
 }
 .text {
   position: absolute;

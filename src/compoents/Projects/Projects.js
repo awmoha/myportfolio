@@ -14,7 +14,7 @@ const Projects = () => {
       <br />
       <br />
       <section class="row container-about ">
-     <div>
+     <div className="text_title_Projects">
         <h1 className="h1_Project" data-aos="fade-up" data-aos-delay="50">
           Projects
         </h1>
