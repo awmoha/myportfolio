@@ -58,6 +58,7 @@ const Projects = () => {
                 desc={project.desc}
                 path={project.path}
                 lang={project.lang}
+                github={project.github}
                 list={project.list}
                 key={index}
               />
@@ -69,6 +70,7 @@ const Projects = () => {
                 desc={project.desc}
                 path={project.path}
                 lang={project.lang}
+                github={project.github}
                 list={project.list}
                 key={index}
               />

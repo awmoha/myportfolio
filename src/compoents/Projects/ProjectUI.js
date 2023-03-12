@@ -47,12 +47,14 @@ const ProjectUI = (props) => {
   const [title, setTitle] = useState("");
   const [desc, setDesc] = useState("");
   const [lang, setLang] = useState("");
+  const [github, setGithub] = useState("");
   const [path, setPath] = useState("");
   const [list, setList] = useState([]);
 
-  function setData(title, lang, desc, path, list) {
+  function setData(title, lang, github,  desc, path, list) {
     setTitle(title);
     setLang(lang);
+    setGithub(github)
     setDesc(desc);
     setPath(path);
     setList(list);
@@ -81,6 +83,7 @@ const ProjectUI = (props) => {
             handleChange={handleChange}
             title={title}
             lang={lang}
+            github={github}
             desc={desc}
             path={path}
             list={list}
@@ -94,22 +97,25 @@ const ProjectUI = (props) => {
         data-aos="fade-up"
         class="project_width"
         onClick={() =>
-          setData(props.title, props.lang, props.desc, props.path, props.list)
+          setData(props.title, props.lang, props.github, props.desc, props.path, props.list)
         }
       >
-        <Element>
+        <div className="my-grid-container">
           <CardActions className="project_box" onClick={handleClickOpenText}>
-            <Box className="project_img">
-              <img src={props.img} alt={props.title} />
+            <Box className="project_img"  style={{ height: "350px" }}>
+              <img 
+                src={props.img}
+                alt={props.title}
+                style={{ objectFit: "cover", height: "100%", width: "100%" }}
+              />
             </Box>
           </CardActions>
           <CardContent>
             <Typography className="project_title" variant="h6">
               {props.title}
             </Typography>
-
           </CardContent>
-        </Element>
+        </div>
       </div>
     </>
   );

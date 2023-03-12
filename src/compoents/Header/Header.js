@@ -65,20 +65,21 @@ export default function Header({ handleModeChange }) {
   useEffect(() => {
     window.addEventListener("scroll", () => {
       var scrolls = window.scrollY;
+
       if (q) {
-        if (scrolls > 0 && scrolls < 900) {
+        if (scrolls > 0 && scrolls < 300) {
           navhome();
-        } else if (scrolls > 901 && scrolls < 2901) {
+        } else if (scrolls > 300 && scrolls < 1980) {
           navproj();
-        } else if (scrolls > 2902 && scrolls < 3000) {
+        } else if (scrolls > 1980 && scrolls < 3000) {
           navcontact();
         }
       } else {
-        if (scrolls > 0 && scrolls < 900) {
+        if (scrolls > 0 && scrolls < 300) {
           navhome();
-        } else if (scrolls > 901 && scrolls < 2901) {
+        } else if (scrolls > 300 && scrolls < 1980) {
           navproj();
-        } else if (scrolls > 2902 && scrolls < 3000) {
+        } else if (scrolls > 1980 && scrolls < 3000) {
           navcontact();
         }
       }

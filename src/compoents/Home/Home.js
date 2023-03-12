@@ -65,13 +65,15 @@ export const Home = () => {
           </a>
         </div> */}
         <article className="skills col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12">
-          <div className="hr">
-            <hr></hr>
-          </div>
+          <hr
+            className="hr"
+            style={{ width: "15%", textAlign: "left", marginLeft: 0 }}
+          ></hr>
+
           <strong className="strong">Working with:</strong>
           <p className="skillsTest">
-            HTML5, CSS3, JavaScript, React.js & React.native, SQL, Node.js, Git, and good skills in
-            C++/C# and TypeScript.
+            HTML5, CSS3, JavaScript, React.js & React.native, SQL, Node.js, Git,
+            and good skills in C++/C# and TypeScript.
           </p>
         </article>
       </section>

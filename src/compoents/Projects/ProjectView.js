@@ -85,7 +85,7 @@ function ProjectView(props, handleClickCloseText) {
       fillColor: "#AF9AB2",
     },
   };
-
+  console.log(props);
   return (
     <div
       className={props.display ? "project_view" : "project_views_close"}
@@ -139,8 +139,20 @@ function ProjectView(props, handleClickCloseText) {
                       <p>{props.lang}</p>
                     </div>
                   </Grid>
-
                   <Grid item sm={12} md={6}>
+                    <div className="project_view_github">
+                      <strong>Github: </strong>
+                      {props.github !== "" ? (
+                        <a href={props.github} target="_blank">
+                          {props.github}
+                        </a>
+                      ) : (
+                        <p>Confidentiality agreement</p>
+                      )}
+                    </div>
+                  </Grid>
+
+                  <Grid item sm={12} md={12}>
                     <div className="project_view_desc">
                       <strong>Description:</strong>
                       <p> {props.desc} </p>

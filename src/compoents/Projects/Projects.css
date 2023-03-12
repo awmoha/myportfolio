@@ -51,19 +51,12 @@ h1 {
 }
 
 .project_img img {
-  height: 100%;
-  width: 100%;
   border-radius: 15px;
   object-fit: cover;
-
 }
 
 .project_width:hover {
   transform: scale(1.05);
-}
-.project_box h6 {
-  text-align: center;
-  margin-top: 10px;
 }
 
 @media screen and (max-width: 768px) {

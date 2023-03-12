@@ -76,9 +76,13 @@ small {
 .dark-mode .project_view_body div {
   color: var(--black-color-bg);
 }
-.dark-mode .dialogDocs{
+.dark-mode .hr {
   background-color: var(--white-color-smoke-bg);
-color: #00f2fe;
+
+}
+.dark-mode .dialogDocs {
+  background-color: var(--white-color-smoke-bg);
+  color: #00f2fe;
 }
 .dark-mode .p_Lang {
   color: var(--black-color-bg);
@@ -98,9 +102,8 @@ color: #00f2fe;
 .white-mode .myText2 {
   color: var(--black-color-bg);
 }
-.white-mode.dialogDocs{
+.white-mode.dialogDocs {
   background-color: var(--white-color-smoke-bg);
-
 }
 .white-mode .h1_Project {
   color: var(--black-color-bg);
@@ -151,6 +154,10 @@ color: #00f2fe;
 
 .white-mode .mode-icon {
   color: var(--purple-dark-color);
+}
+
+.white-mode .hr {
+  background-color: var( --black-color-bg);
 }
 
 .purple-text {
