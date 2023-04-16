@@ -3,7 +3,7 @@ import { Element } from "react-scroll";
 import "./Contact.css";
 import Footer from "../Footer/Footer";
 import firebase from "../../FirebaseConfig";
-import myBild from "./moha.awad.png";
+import myBild from "./moha.awad.jpg";
 import { Box, Grid } from "@material-ui/core";
 
 function Contact() {
@@ -55,7 +55,7 @@ function Contact() {
         <strong className="col-12">Mohammad Awad</strong>
         <img
           src={myBild}
-          width="250"
+          width="230"
           height="400"
           alt="Mohammad Awad"
           className="moha_img"
