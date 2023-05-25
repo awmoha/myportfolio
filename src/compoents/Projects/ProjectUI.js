@@ -1,20 +1,8 @@
 import React, { useState } from "react";
-import { Element } from "react-scroll";
 import {
-  Button,
   Dialog,
-  DialogTitle,
-  DialogContent,
-  DialogActions,
-  DialogContentText,
-  TextField,
-  Select,
-  MenuItem,
   makeStyles,
-  FormControl,
-  Card,
   CardActions,
-  CardMedia,
   CardContent,
   Typography,
   Box,
@@ -51,10 +39,10 @@ const ProjectUI = (props) => {
   const [path, setPath] = useState("");
   const [list, setList] = useState([]);
 
-  function setData(title, lang, github,  desc, path, list) {
+  function setData(title, lang, github, desc, path, list) {
     setTitle(title);
     setLang(lang);
-    setGithub(github)
+    setGithub(github);
     setDesc(desc);
     setPath(path);
     setList(list);
@@ -97,16 +85,28 @@ const ProjectUI = (props) => {
         data-aos="fade-up"
         class="project_width"
         onClick={() =>
-          setData(props.title, props.lang, props.github, props.desc, props.path, props.list)
+          setData(
+            props.title,
+            props.lang,
+            props.github,
+            props.desc,
+            props.path,
+            props.list
+          )
         }
       >
-        <div className="my-grid-container">
+        <div className="my-grid-container" onClick={handleClickOpenText}>
           <CardActions className="project_box" onClick={handleClickOpenText}>
-            <Box className="project_img"  style={{ height: "350px" }}>
-              <img 
+            <Box
+              className="project_img"
+              style={{ height: "350px", cursor: "pointer" }}
+              onClick={handleClickOpenText}
+            >
+              <img
                 src={props.img}
                 alt={props.title}
                 style={{ objectFit: "cover", height: "100%", width: "100%" }}
+                onClick={handleClickOpenText}
               />
             </Box>
           </CardActions>

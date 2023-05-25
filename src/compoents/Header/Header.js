@@ -130,17 +130,17 @@ export default function Header({ handleModeChange }) {
         />
       </div>
       <div className="header_right">
-        <Link to="home" smooth={true} duration={900}>
+        <Link to="home" smooth={true.toString()} duration={900}>
           <h5 className={home ? "nav-active" : ""} onClick={() => navhome()}>
             Home
           </h5>
         </Link>
-        <Link to="projects" smooth={true} duration={900}>
+        <Link to="projects" smooth={true.toString()} duration={900}>
           <h5 className={proj ? "nav-active" : ""} onClick={() => navproj()}>
             Projects
           </h5>
         </Link>
-        <Link to="contact" smooth={true} duration={900}>
+        <Link to="contact" smooth={true.toString()} duration={900}>
           <h5
             className={contacts ? "nav-active" : ""}
             onClick={() => navcontact()}
@@ -148,7 +148,7 @@ export default function Header({ handleModeChange }) {
             Contact
           </h5>
         </Link>
-        <h5 smooth={true} onClick={handleClickOpenText}>
+        <h5 smooth={true.toString()} onClick={handleClickOpenText}>
           Docs
         </h5>{" "}
       </div>
@@ -173,17 +173,17 @@ export default function Header({ handleModeChange }) {
         </button>
       </div>
       <div className={show ? "show" : "mobile_view"}>
-        <Link to="home" smooth={true} duration={900}>
+        <Link to="home" smooth={true.toString()} duration={900}>
           <h5 className={home ? "nav-active" : ""} onClick={() => navhome()}>
             Home
           </h5>
         </Link>
-        <Link to="projects" smooth={true} duration={900}>
+        <Link to="projects" smooth={true.toString()} duration={900}>
           <h5 className={proj ? "nav-active" : ""} onClick={() => navproj()}>
             Projects
           </h5>
         </Link>
-        <Link to="contact" smooth={true} duration={900}>
+        <Link to="contact" smooth={true.toString()} duration={900}>
           <h5
             className={contacts ? "nav-active" : ""}
             onClick={() => navcontact()}
@@ -220,7 +220,7 @@ export default function Header({ handleModeChange }) {
                         {" "}
                         <a
                           href={resume}
-                          download="Mohammad awad CV"
+                          download="Mohammad awad"
                           target="_blank"
                           className={classes.a}
                         >

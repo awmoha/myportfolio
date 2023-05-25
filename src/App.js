@@ -1,4 +1,3 @@
-// import "./styles.css";
 import { useState, useEffect } from "react";
 import "./index.css";
 import Header from "./compoents/Header/Header";
@@ -84,7 +83,7 @@ function App() {
             <li></li>
           </ul>
         </div>
-        <div className={whiteMode ? "white-mode" : "dark-mode"}>
+        <div class={whiteMode ? "white-mode" : "dark-mode"}>
           <Header handleModeChange={handleModeChange} />
           <Home />
           <Projects />

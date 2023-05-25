@@ -21,7 +21,7 @@ const Projects = () => {
     <small>Collection of selected work from my studies</small>
     </div>
         <div className="project_button">
-          <Link to="project_scroll" smooth={true} duration={500}>
+          <Link to="project_scroll" smooth={true.toString()} duration={500}>
             <h4
               className={
                 choosen ? "projectContainer__title--active" : undefined
@@ -34,7 +34,7 @@ const Projects = () => {
               Web 
             </h4>
           </Link>
-          <Link to="project_scroll" smooth={true} duration={500}>
+          <Link to="project_scroll" smooth={true.toString()} duration={500}>
             <h4
               className={
                 !choosen ? "projectContainer__title--active" : undefined

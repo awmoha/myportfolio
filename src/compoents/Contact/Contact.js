@@ -1,14 +1,17 @@
-import React, { useState } from "react";
+import React, { useState, useRef  } from "react";
 import { Element } from "react-scroll";
 import "./Contact.css";
 import Footer from "../Footer/Footer";
 import firebase from "../../FirebaseConfig";
 import myBild from "./moha.awad.jpg";
 import { Box, Grid } from "@material-ui/core";
+import emailjs from "emailjs-com";
+
 
 function Contact() {
   const [isSending, setIsSending] = useState(false);
   const [isSent, setIsSent] = useState(false);
+  const form = useRef();
 
   const contactForm = firebase.database().ref("contactMessages");
 
@@ -48,6 +51,17 @@ function Contact() {
     document.getElementById(id).reset();
   };
 
+  const sendEmail = (e) => {
+    e.preventDefault();
+
+    emailjs.sendForm('service_l0ehoyr', 'template_rcb7vgt', form.current, 'LtNrC1KvZBgKskyxe')
+      .then((result) => {
+          console.log(result.text);
+      }, (error) => {
+          console.log(error.text);
+      });
+  };
+
   return (
     <Element id="contact">
       <Box className="row img_contact" data-aos="fade-up">
@@ -59,7 +73,6 @@ function Contact() {
           height="400"
           alt="Mohammad Awad"
           className="moha_img"
-          mt-5
         />
 
         {/* <Box className="lookingStrong col-12 mt-5">
@@ -85,7 +98,9 @@ function Contact() {
               id="contact_form"
               className="contact_form"
               onSubmit={contactFormSubmit}
-              novalidate
+              noValidate
+              ref={form}
+
             >
               <label>Your name</label>
               <input class="form-control" name="name" id="nameField" required />

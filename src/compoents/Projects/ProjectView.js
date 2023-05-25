@@ -1,15 +1,6 @@
 import React, { useState } from "react";
 import {
-  Button,
-  Dialog,
-  DialogTitle,
   DialogContent,
-  DialogActions,
-  DialogContentText,
-  TextField,
-  Select,
-  MenuItem,
-  InputLabel,
   makeStyles,
   Grid,
   Box,
@@ -43,10 +34,6 @@ const useStyles = makeStyles((theme) => ({
 function ProjectView(props, handleClickCloseText) {
   const classes = useStyles();
   const [chosen, setChosen] = useState(true);
-  const [closeModal, setCloseModag] = useState(false);
-  // const handleClickCloseText = () => {
-  //   setCloseModag(true);
-  // };
 
   window.onclick = function (event) {
     const modal = document.getElementById("select");
@@ -85,7 +72,6 @@ function ProjectView(props, handleClickCloseText) {
       fillColor: "#AF9AB2",
     },
   };
-  console.log(props);
   return (
     <div
       className={props.display ? "project_view" : "project_views_close"}
@@ -143,7 +129,11 @@ function ProjectView(props, handleClickCloseText) {
                     <div className="project_view_github">
                       <strong>Github: </strong>
                       {props.github !== "" ? (
-                        <a href={props.github} target="_blank">
+                        <a
+                          href={props.github}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
                           {props.github}
                         </a>
                       ) : (
