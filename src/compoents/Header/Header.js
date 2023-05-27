@@ -7,24 +7,17 @@ import gokaya from "./gokaya.pdf";
 import { Icon } from "@iconify/react";
 
 import {
-  List,
   Box,
-  Card,
-  Container,
   DialogTitle,
   Dialog,
   DialogContent,
-  DialogContentText,
-  IconButton,
   Button,
   makeStyles,
-  ListItem,
-  MenuItem,
   Grid,
-  Typography,
 } from "@material-ui/core";
-import { Classic } from "@theme-toggles/react";
-import { height } from "@mui/system";
+import { Switch } from "@mui/material";
+import { RiSunFill, RiMoonFill } from "react-icons/ri";
+
 const useStyles = makeStyles((theme) => ({
   customDialogMobil: {
     "& .MuiPaper-root": {
@@ -48,7 +41,7 @@ const useStyles = makeStyles((theme) => ({
     padding: 10,
   },
 }));
-export default function Header({ handleModeChange }) {
+export default function Header({ handleModeChange, whiteMode }) {
   const classes = useStyles();
   const [show, setShow] = useState(false);
   const [home, setHome] = useState(true);
@@ -111,24 +104,43 @@ export default function Header({ handleModeChange }) {
     setShow(false);
   }
   function navdocs() {
-   
     setShow(false);
   }
 
+  const sunOpacity = whiteMode ? 1 : 0.5;
+  const moonOpacity = whiteMode ? 0.5 : 1;
   return (
     <div className="header">
       <div className="header_left">
         <h3>
           &lt; Moha<span style={{ color: "#4070F4" }}>mm</span>ad &gt;
-          <p className="fullstack">Full-stack developer student</p>
+          <p style={{ marginLeft: "2vh" }} className="fullstack">
+            Full-stack developer
+          </p>
         </h3>
       </div>
-      <div onClick={handleModeChange}>
-        <Classic
-          style={{ color: "white" }}
-          onToggle={() => document.body.classList.toggle("dark")}
+
+      <div
+        style={{
+          display: "flex",
+          alignItems: "center",
+        }}
+      >
+        <RiMoonFill style={{ opacity: moonOpacity, marginRight: "10px" }} />
+        <Switch
+          color="primary"
+          checked={whiteMode}
+          onChange={handleModeChange}
+          sx={{
+            "& .MuiSwitch-track": {
+              backgroundColor: "#8b949e",
+            },
+            
+          }}
         />
+        <RiSunFill style={{ opacity: sunOpacity, marginLeft: "10px" }} />
       </div>
+
       <div className="header_right">
         <Link to="home" smooth={true.toString()} duration={900}>
           <h5 className={home ? "nav-active" : ""} onClick={() => navhome()}>
@@ -152,7 +164,6 @@ export default function Header({ handleModeChange }) {
           Docs
         </h5>{" "}
       </div>
-
       <div className="toggleButton">
         <button
           className="toggleButton_bg"
@@ -191,9 +202,9 @@ export default function Header({ handleModeChange }) {
             Contact
           </h5>
         </Link>
-          <div onClick={navdocs}>
+        <div onClick={navdocs}>
           <h5 onClick={handleClickOpenText}>Docs</h5>
-          </div>
+        </div>
         {showDataText && (
           <Box>
             <Dialog
@@ -211,7 +222,7 @@ export default function Header({ handleModeChange }) {
               <Grid container spacing={3}>
                 <Grid item sm={12} md={6}>
                   <Box>
-                    <DialogTitle>CV and references</DialogTitle>
+                    <DialogTitle>CV & personal letter</DialogTitle>
                     <DialogContent className={classes.mt4}>
                       <Button
                         variant="contained"

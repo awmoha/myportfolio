@@ -69,7 +69,24 @@ small {
 .dark-mode label {
   color: var(--black-color-bg);
 }
+.dark-mode .container {
+  background-color: var(--gray-color);
+}
+.dark-mode .container input {
+  background-color: var(--gray-color);
+  color: var(--white-color-bg);
+}
 
+.dark-mode .container textarea {
+  background-color: var(--gray-color);
+  color: var(--white-color-bg);
+}
+.dark-mode .container label {
+  color: var(--white-color-bg);
+}
+.dark-mode .container h3 {
+  color: var(--white-color-bg);
+}
 .dark-mode .project_view_container div {
   color: var(--black-color-bg);
 }
@@ -78,7 +95,6 @@ small {
 }
 .dark-mode .hr {
   background-color: var(--white-color-smoke-bg);
-
 }
 .dark-mode .dialogDocs {
   background-color: var(--white-color-smoke-bg);
@@ -157,7 +173,7 @@ small {
 }
 
 .white-mode .hr {
-  background-color: var( --black-color-bg);
+  background-color: var(--black-color-bg);
 }
 
 .purple-text {

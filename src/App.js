@@ -13,6 +13,7 @@ function App() {
 
   const handleModeChange = () => {
     setWhitetMode(!whiteMode);
+    document.body.classList.toggle("dark");
   };
 
   const [loading, isLoading] = useState(true);
@@ -84,7 +85,7 @@ function App() {
           </ul>
         </div>
         <div class={whiteMode ? "white-mode" : "dark-mode"}>
-          <Header handleModeChange={handleModeChange} />
+          <Header whiteMode={whiteMode} handleModeChange={handleModeChange} />
           <Home />
           <Projects />
           <br></br>
