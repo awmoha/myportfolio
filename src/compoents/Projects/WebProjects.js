@@ -43,13 +43,7 @@ const imagesSchoolApp = importAll(
     /\.(png|jpe?g|svg)$/
   )
 );
-const imagesQRCode = importAll(
-  require.context(
-    "../../assets/Projects/web/QR_Code",
-    false,
-    /\.(png|jpe?g|svg)$/
-  )
-);
+
 const imagesQuiz = importAll(
   require.context("../../assets/Projects/web/Quiz", false, /\.(png|jpe?g|svg)$/)
 );
@@ -60,16 +54,10 @@ const imagesBankCard = importAll(
     /\.(png|jpe?g|svg)$/
   )
 );
-const imagesBookningStaff = importAll(
-  require.context(
-    "../../assets/Projects/web/BookningsForm",
-    false,
-    /\.(png|jpe?g|svg)$/
-  )
-);
+
 const WebProjects = [
   {
-    title: "Internship 2 'SmartRefill'",
+    title: "Internship 2 'SmartRefill AB'",
     img: imagesSmartRefill[42],
     desc: "Create a new frontend application that simplifies the lives of customers and in-house sales staff by allowing them to generate reports based on Refill data.This application can be integrated with our intern application and enable users to access various reports, from basic annual sales reports to complex filtered reports based on multiple variables.",
     lang: "React, TypeScript, Vite.js, Emotion.js, Chakra UI, Redux, Redux Saga, REST API, Figma, Chart.js, react-select-event, testing: vite.test,  jest and React-testing-library.",
@@ -104,15 +92,7 @@ const WebProjects = [
     path: "../../assets/Projects/web/Highscores",
     list: imagesHighScore,
   },
-  {
-    title: "Nike website",
-    img: imagesNikeWebsite[1],
-    desc: "Another vision of Nike website.",
-    lang: "HTML, CSS, Bootstrap, JavaScript.",
-    github: "https://github.com/awmoha/Nike_website",
-    path: "../../assets/Projects/web/adidas_website/",
-    list: imagesNikeWebsite,
-  },
+
   {
     title: "School application",
     img: imagesSchoolApp[0],
@@ -121,15 +101,6 @@ const WebProjects = [
     github: "https://github.com/awmoha/Projekt-arbete--school-applikation-",
     path: "../../assets/Projects/web/School_Project",
     list: imagesSchoolApp,
-  },
-  {
-    title: "QR Code",
-    img: imagesQRCode[0],
-    desc: "QR Code Generator PRO. Try Free text, Tracking and Supports",
-    lang: "HTML, CSS, Bootstrap, JavaScript.",
-    github: "https://github.com/awmoha/QR_Code",
-    path: "../../assets/Projects/web/QR_Code",
-    list: imagesQRCode,
   },
 
   {
@@ -144,22 +115,13 @@ const WebProjects = [
 
   {
     title: "Bank Card",
-    img: imagesBankCard[0],
+    img: imagesBankCard[6],
     desc: "Created an application where the user can handle different payment cards. The user must be able to have up to a maximum of 4 cards.",
-    lang: "HTML, CSS, Bootstrap, JavaScript, React, Redux.",
+    lang: "HTML, CSS, JavaScript, React, Redux.",
     github: "https://github.com/awmoha/Bank-Card",
     path: "../../assets/Projects/web/Bank_Card",
-    list: imagesBankCard,
-  },
-
-  {
-    title: "Booknings staff",
-    img: imagesBookningStaff[0],
-    desc: "Booknings staff",
-    lang: "HTML, CSS, JavaScript, React.",
-    github: "",
-    path: "../../assets/Projects/web/BookningsForm",
-    list: imagesBookningStaff,
+    list: [imagesBankCard[7]],
+    webLink: 'https://bank-card-ec6f2.web.app/'
   },
 ];
 

@@ -11,7 +11,23 @@
 h1 {
   color: white;
 }
+.round-button {
+  position: absolute;
+  font-size: 4.5vh;
+  top: -10px; /* Justera önskad topposition här */
+  right: -1px; /* Justera önskad högerposition här */
+  background-color: #0d1117;
+  color: #fff; /* Ange önskad textfärg här */
+  border: none;
+  border-radius: 15px;
+  padding: 1vh 1vw;
+  cursor: pointer;
+  z-index: 1; /* Se till att knappen visas ovanpå bilden */
+}
+.round-button:hover {
+  background:  #192435;;
 
+}
 .projectContainer__title--active {
   text-align: center;
   border-bottom: 2px solid #4c75f2;

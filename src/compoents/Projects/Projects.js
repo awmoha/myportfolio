@@ -60,6 +60,7 @@ const Projects = () => {
                 lang={project.lang}
                 github={project.github}
                 list={project.list}
+                webLink={project.webLink}
                 key={index}
               />
             ))
@@ -72,6 +73,7 @@ const Projects = () => {
                 lang={project.lang}
                 github={project.github}
                 list={project.list}
+                webLink={project.webLink}
                 key={index}
               />
             ))}

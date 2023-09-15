@@ -115,7 +115,7 @@ export default function Header({ handleModeChange, whiteMode }) {
         <h3>
           &lt; Moha<span style={{ color: "#4070F4" }}>mm</span>ad &gt;
           <p style={{ marginLeft: "2vh" }} className="fullstack">
-            Full-stack developer
+            Frontend developer
           </p>
         </h3>
       </div>
@@ -220,7 +220,7 @@ export default function Header({ handleModeChange, whiteMode }) {
                 ></i>
               </Box>
               <Grid container spacing={3}>
-                <Grid item sm={12} md={6}>
+                {/* <Grid item sm={12} md={6}>
                   <Box>
                     <DialogTitle>CV & personal letter</DialogTitle>
                     <DialogContent className={classes.mt4}>
@@ -247,8 +247,8 @@ export default function Header({ handleModeChange, whiteMode }) {
                       </Button>
                     </DialogContent>
                   </Box>
-                </Grid>
-                <Grid item sm={12} md={6}>
+                </Grid> */}
+                <Grid item sm={12} md={12}>
                   <Box>
                     <DialogTitle> Internship Review</DialogTitle>
                     {/* <DialogContent>

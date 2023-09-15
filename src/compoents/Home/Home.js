@@ -72,8 +72,10 @@ export const Home = () => {
 
           <strong className="strong">Working with:</strong>
           <p className="skillsTest">
-            HTML5, CSS3, JavaScript, TS, React.js & React.Native & Redux, SQL, Node.js, Git,
-            and good skills in C++/C#
+            HTML5, CSS3, JavaScript, TS, React.js & React.Native & Redux,
+            Next.js, <p>SQL, PgAdmin, Docker, Node.js, Github & GitLab, and good skills in
+            C++/C#
+            </p>
           </p>
         </article>
       </section>

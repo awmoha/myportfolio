@@ -103,6 +103,7 @@ small {
 .dark-mode .p_Lang {
   color: var(--black-color-bg);
 }
+
 .white-mode label {
   color: var(--black-color-bg);
 }
@@ -157,6 +158,32 @@ small {
 }
 .white-mode a {
   color: var(--purple-dark-color);
+}
+/* 
+  --purple-color: #acb4fe;
+  --color-bg-variant: #2c2c6c;
+  --color-primary-variant: rgba(77, 181, 255, 0.4);
+  --purple-smoke-color: #cbbee7;
+  --white-smoke-color: #8b949e;
+  --white-color: #e5e5e5;
+  --gradient-color: linear-gradient(99.51deg, #cbbee7 9.03%, #ffffff 89.53%);
+
+  --white-gradient-color: linear-gradient(
+    99.51deg,
+    #acb4fe 9.03%,
+    #ae88fe 89.53%
+  );*/
+.white-mode .header {
+  background-color: #a2a7e6; /* Byt ut med önskad färgkod */
+  color: var(--black-color);
+}
+
+
+.white-mode .header div,
+.white-mode .header p,
+.white-mode .header h5,
+.white-mode .header h3 {
+  color: var(--black-color);
 }
 
 .white-mode .header-title-box {

@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import {
   Dialog,
   makeStyles,
@@ -30,6 +30,7 @@ const useStyles = makeStyles((theme) => ({
 }));
 const ProjectUI = (props) => {
   const classes = useStyles();
+  const [showDataText, setShowDataText] = useState(false);
 
   const [view, setView] = useState(false);
   const [title, setTitle] = useState("");
@@ -38,22 +39,28 @@ const ProjectUI = (props) => {
   const [github, setGithub] = useState("");
   const [path, setPath] = useState("");
   const [list, setList] = useState([]);
+  const [webLink, setWebLink] = useState("");
 
-  function setData(title, lang, github, desc, path, list) {
+  useEffect(() => {
+    setShowDataText(view); // Uppdatera showDataText när view ändras
+  }, [view]);
+
+  function setData(title, lang, github, desc, path, list, webLink) {
     setTitle(title);
     setLang(lang);
     setGithub(github);
     setDesc(desc);
     setPath(path);
     setList(list);
-    handleChange();
+    setWebLink(webLink);
+    setView(!view); // Uppdatera view för att öppna dialogrutan
   }
   function handleChange() {
     setView(!view);
   }
-  const [showDataText, setShowDataText] = useState(false);
+
   const handleClickOpenText = () => {
-    setShowDataText(true);
+    setShowDataText(!showDataText);
   };
   const handleClickCloseText = () => {
     setShowDataText(false);
@@ -68,13 +75,14 @@ const ProjectUI = (props) => {
         {view ? (
           <ProjectView
             display={view}
-            handleChange={handleChange}
+            handleChange={() => setView(false)} // Stäng dialogrutan när det är dags
             title={title}
             lang={lang}
             github={github}
             desc={desc}
             path={path}
             list={list}
+            webLink={webLink}
             handleClickCloseText={handleClickCloseText}
           />
         ) : (
@@ -91,23 +99,36 @@ const ProjectUI = (props) => {
             props.github,
             props.desc,
             props.path,
-            props.list
+            props.list,
+            props.webLink
           )
         }
       >
         <div className="my-grid-container" onClick={handleClickOpenText}>
-          <CardActions className="project_box" onClick={handleClickOpenText}>
+          <CardActions className="project_box">
             <Box
               className="project_img"
-              style={{ height: "350px", cursor: "pointer" }}
-              onClick={handleClickOpenText}
+              style={{
+                height: "350px",
+                cursor: "pointer",
+                position: "relative",
+              }}
             >
               <img
                 src={props.img}
                 alt={props.title}
                 style={{ objectFit: "cover", height: "100%", width: "100%" }}
-                onClick={handleClickOpenText}
               />
+              {props.webLink && ( // Villkorlig rendering
+                <a
+                  href={props.webLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="round-button"
+                >
+                  Visit Web
+                </a>
+              )}
             </Box>
           </CardActions>
           <CardContent>
