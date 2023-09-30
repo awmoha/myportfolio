@@ -73,7 +73,9 @@ const WebProjects = [
     github: "",
     path: "../../assets/Projects/web/fetch_react",
     list: imagesGokaya,
+    webLink: "https://gokaya.se/",
   },
+
   {
     title: "CMS Strapi, e-commerce",
     img: imagesCMS[1],
@@ -82,6 +84,16 @@ const WebProjects = [
     github: "https://github.com/awmoha/Cms-Strapi",
     path: "../../assets/Projects/web/Highscores",
     list: imagesCMS,
+  },
+  {
+    title: "Bank Card",
+    img: imagesBankCard[6],
+    desc: "Created an application where the user can handle different payment cards. The user must be able to have up to a maximum of 4 cards.",
+    lang: "HTML, CSS, JavaScript, React, Redux.",
+    github: "https://github.com/awmoha/Bank_Card",
+    path: "../../assets/Projects/web/Bank_Card",
+    list: [imagesBankCard[7]],
+    webLink: "https://bankcardreact.web.app/",
   },
   {
     title: "Highscores",
@@ -111,17 +123,6 @@ const WebProjects = [
     github: "https://github.com/awmoha/Quiz-",
     path: "../../assets/Projects/web/Quiz",
     list: imagesQuiz,
-  },
-
-  {
-    title: "Bank Card",
-    img: imagesBankCard[6],
-    desc: "Created an application where the user can handle different payment cards. The user must be able to have up to a maximum of 4 cards.",
-    lang: "HTML, CSS, JavaScript, React, Redux.",
-    github: "https://github.com/awmoha/Bank-Card",
-    path: "../../assets/Projects/web/Bank_Card",
-    list: [imagesBankCard[7]],
-    webLink: 'https://bank-card-ec6f2.web.app/'
   },
 ];
 

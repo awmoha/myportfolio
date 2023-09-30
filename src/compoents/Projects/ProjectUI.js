@@ -6,8 +6,10 @@ import {
   CardContent,
   Typography,
   Box,
+  styled,
 } from "@material-ui/core";
 import ProjectView from "./ProjectView";
+import { motion } from "framer-motion";
 
 const useStyles = makeStyles((theme) => ({
   customDialogMobil: {
@@ -26,6 +28,38 @@ const useStyles = makeStyles((theme) => ({
   },
   mt2: {
     marginTop: theme.spacing(2),
+  },
+  linkBubble: {
+    width: "10rem",
+    height: "10rem",
+    display: "flex",
+    justifyContent: "center",
+    alignItems: "center",
+    fontFamily: "$text", // Jag har lagt till detta, men du måste definiera "$text" någonstans
+    fontWeight: "500",
+    fontSize: "1.4rem",
+    textAlign: "center",
+    position: "absolute",
+    background: "#F1F1F1",
+    color: "#000",
+    borderRadius: "100%",
+    zIndex: 1000,
+    right: "0rem",
+    top: "-4.5rem",
+    cursor: "pointer",
+
+    "&:hover": {
+      background: "#CCCCCC",
+    },
+
+    // Mediefråga för responsiv design vid bp1
+    [theme.breakpoints.up("bp1")]: {
+      width: "14.8rem",
+      height: "14.8rem",
+      right: "10rem",
+      top: "-7.4rem",
+      fontSize: "3rem",
+    },
   },
 }));
 const ProjectUI = (props) => {
@@ -120,19 +154,27 @@ const ProjectUI = (props) => {
                 style={{ objectFit: "cover", height: "100%", width: "100%" }}
               />
               {props.webLink && ( // Villkorlig rendering
+                // <a
+                //   href={props.webLink}
+                //   target="_blank"
+                //   rel="noopener noreferrer"
+                //   className="round-button"
+                // >
+                //   <Typography variant="h5"> Visit Website</Typography>
+                // </a>
                 <a
+                  className={classes.linkBubble}
+                  transition={{ type: "spring", bounce: 0.5, delay: 1.7 }}
+                  target="__blank"
                   href={props.webLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="round-button"
                 >
-                  Visit Web
+                  Visit Website
                 </a>
               )}
             </Box>
           </CardActions>
           <CardContent>
-            <Typography className="project_title" variant="h6">
+            <Typography className="project_title" variant="h5">
               {props.title}
             </Typography>
           </CardContent>
