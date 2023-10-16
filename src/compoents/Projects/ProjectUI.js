@@ -154,14 +154,6 @@ const ProjectUI = (props) => {
                 style={{ objectFit: "cover", height: "100%", width: "100%" }}
               />
               {props.webLink && ( // Villkorlig rendering
-                // <a
-                //   href={props.webLink}
-                //   target="_blank"
-                //   rel="noopener noreferrer"
-                //   className="round-button"
-                // >
-                //   <Typography variant="h5"> Visit Website</Typography>
-                // </a>
                 <a
                   className={classes.linkBubble}
                   transition={{ type: "spring", bounce: 0.5, delay: 1.7 }}

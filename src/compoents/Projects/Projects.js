@@ -18,7 +18,7 @@ const Projects = () => {
         <h1 className="h1_Project" data-aos="fade-up" data-aos-delay="50">
           Projects
         </h1>
-    <small>Collection of selected work from my studies</small>
+    <small>Collection of selected work from my studies:</small>
     </div>
         <div className="project_button">
           <Link to="project_scroll" smooth={true.toString()} duration={500}>

@@ -58,7 +58,7 @@ const imagesBankCard = importAll(
 const WebProjects = [
   {
     title: "Internship 2 'SmartRefill AB'",
-    img: imagesSmartRefill[42],
+    img: imagesSmartRefill[39],
     desc: "Create a new frontend application that simplifies the lives of customers and in-house sales staff by allowing them to generate reports based on Refill data.This application can be integrated with our intern application and enable users to access various reports, from basic annual sales reports to complex filtered reports based on multiple variables.",
     lang: "React, TypeScript, Vite.js, Emotion.js, Chakra UI, Redux, Redux Saga, REST API, Figma, Chart.js, react-select-event, testing: vite.test,  jest and React-testing-library.",
     github: "",
@@ -85,16 +85,7 @@ const WebProjects = [
     path: "../../assets/Projects/web/Highscores",
     list: imagesCMS,
   },
-  {
-    title: "Bank Card",
-    img: imagesBankCard[6],
-    desc: "Created an application where the user can handle different payment cards. The user must be able to have up to a maximum of 4 cards.",
-    lang: "HTML, CSS, JavaScript, React, Redux.",
-    github: "https://github.com/awmoha/Bank_Card",
-    path: "../../assets/Projects/web/Bank_Card",
-    list: [imagesBankCard[7]],
-    webLink: "https://bankcardreact.web.app/",
-  },
+  
   {
     title: "Highscores",
     img: imagesHighScore[0],
@@ -123,6 +114,17 @@ const WebProjects = [
     github: "https://github.com/awmoha/Quiz-",
     path: "../../assets/Projects/web/Quiz",
     list: imagesQuiz,
+    webLink: "https://awmoha.github.io/Quiz-/",
+  },
+  {
+    title: "Bank Card",
+    img: imagesBankCard[6],
+    desc: "Created an application where the user can handle different payment cards. The user must be able to have up to a maximum of 4 cards.",
+    lang: "HTML, CSS, JavaScript, React, Redux.",
+    github: "https://github.com/awmoha/Bank_Card",
+    path: "../../assets/Projects/web/Bank_Card",
+    list: [imagesBankCard[7]],
+    webLink: "https://bankcardreact.web.app/",
   },
 ];
 
