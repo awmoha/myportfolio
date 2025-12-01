@@ -66,14 +66,17 @@ const WebProjects = [
     list: imagesSmartRefill,
   },
   {
-    title: "Internship 1 'Gokaya AB'",
-    img: imagesGokaya[0],
+    title: (
+      <>
+        Internship 1 'RentalBuddy.io' <span style={{ fontSize: '10px' }}>Former: Gokaya AB</span>
+      </>
+    ),    img: imagesGokaya[0],
     desc: " During my internship I worked with the latest functionality and technology in TypeScript, Sass and JavaScript. My responsibilities have been varied, from developing and designing functionality in several projects, to being a coach to the new students who did their LIA at Gokaya.",
     lang: "TypeScript, JavaScript (React), MUI, CSS, Firebase.",
     github: "",
     path: "../../assets/Projects/web/fetch_react",
     list: imagesGokaya,
-    webLink: "https://gokaya.se/",
+    webLink: "https://www.rentalbuddy.io/",
   },
 
   {

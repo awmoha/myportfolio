@@ -115,7 +115,7 @@ export default function Header({ handleModeChange, whiteMode }) {
         <h3>
           &lt; Moha<span style={{ color: "#4070F4" }}>mm</span>ad &gt;
           <p style={{ marginLeft: "2vh" }} className="fullstack">
-            Frontend developer
+            Fullstack developer
           </p>
         </h3>
       </div>

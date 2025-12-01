@@ -48,7 +48,7 @@ export const Home = () => {
               Next.js,{" "}
               <p>
                 SQL, PgAdmin, Docker, Node.js, Github & GitLab, and good skills
-                in C++/C#
+                in C#
               </p>
             </p>
           </Box>
